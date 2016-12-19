@@ -7,7 +7,7 @@
     <remote name="yocto" fetch="git://git.yoctoproject.org" review="" />
     <default remote="github" revision="master" sync-j="2"/>
 
-    <project path="poky" remote="yocto" name="poky" revision="3d34ae6c11bc2e800f784740c54b2dd2029658ed" upstream="master" />
+    <project path="poky" remote="yocto" name="poky" revision="master" upstream="master" />
     <project path="meta-openembedded" remote="github" name="openembedded/meta-openembedded" revision="master" upstream="master" />
     <project path="meta-raspberrypi" remote="yocto" name="meta-raspberrypi" revision="master" upstream="master" />
     <project path="meta-metrological" remote="github" name="Metrological/meta-metrological" revision="master" upstream="master" />
