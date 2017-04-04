@@ -10,7 +10,7 @@
     <project path="poky" remote="yocto" name="poky" revision="9fe7a69535f9443175da8289633a761f58c372ff" upstream="master" />
     <project path="meta-openembedded" remote="github" name="openembedded/meta-openembedded" revision="b4524eb786472e69e28212a58a329a5e44e40547" upstream="master" />
     <project path="meta-raspberrypi" remote="yocto" name="meta-raspberrypi" revision="0948d17dede617687669a45f7140354a4cf7809c" upstream="master" />
-    <project path="meta-metrological" remote="github" name="Metrological/meta-metrological" revision="master" upstream="master" />
+    <project path="meta-metrological" remote="github" name="Metrological/meta-metrological" revision="c8a66ff9e2d6c480d0f2f17408cea1d7cadc4885" upstream="master" />
     <project path="meta-westeros-raspberrypi" remote="cmf" name="rdkcmf/meta-westeros-raspberrypi" revision="master" upstream="master" />
     <project name="components/opensource/westeros" remote="cmf" revision="master" upstream="master" />
 </manifest>
