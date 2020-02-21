@@ -7,7 +7,7 @@
     <remote name="yocto" fetch="http://git.yoctoproject.org/git" review=""/>
     <default remote="cmf" revision="master" sync-j="2"/>
     <include name="oe-layers.xml"/>
-    <project name="WebPlatformForEmbedded/meta-wpe" remote="github" path="meta-wpe" revision="b911c35260421db5257483e8cc9017e474f58291" upstream="morty"/>
+    <project name="WebPlatformForEmbedded/meta-wpe" remote="github" path="meta-wpe" revision="morty" upstream="morty"/>
     <project name="components/asp/rdk-oe/meta-cmf-bsp-emulator" path="meta-cmf-bsp-emulator" revision="rdk-next"/>
     <project name="components/asp/rdk-oe/meta-rdk-bsp-emulator" path="meta-rdk-bsp-emulator" revision="rdk-next"/>
     <project name="components/generic/rdk-oe/meta-cmf" path="meta-cmf" revision="rdk-next"/>
@@ -20,8 +20,10 @@
     <project name="components/generic/rdk-oe/meta-rdk-ext" path="meta-rdk-ext" revision="rdk-next"/>
     <project name="components/generic/rdk-oe/meta-rdk-video" path="meta-rdk-video" revision="rdk-next"/>
     <project name="rdk/components/generic/crashupload" revision="rdk-next"/>
+    <project name="rdk/components/generic/iarmbus" revision="rdk-next"/>
     <project name="rdk/components/generic/libSyscallWrapper" revision="rdk-next"/>
     <project name="rdk/components/generic/rdk_logger" revision="rdk-next"/>
+    <project name="rdk/components/generic/sys_mon_tools/rdklogctrl" revision="rdk-next"/>
     <project name="rdk/components/generic/sysint" revision="rdk-next"/>
     <project name="rdk/components/generic/syslog_helper" revision="rdk-next"/>
     <project name="rdk/devices/intel-x86-pc/emulator/sysint" path="rdk/components/generic/sysint/device" revision="rdk-next"/>
@@ -35,4 +37,5 @@
     <project name="rdkc/components/opensource/rtmessage" revision="rdk-next"/>
     <project name="rdkc/components/opensource/thumbnail" revision="rdk-next"/>
     <project name="rdkc/devices/raspberrypi/mediastreamer" revision="rdk-next"/>
+    <project name="rdkc/devices/raspberrypi/tdkc" revision="rdk-next"/>
 </manifest>
