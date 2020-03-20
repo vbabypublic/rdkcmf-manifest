@@ -37,5 +37,6 @@
     <project name="rdkc/components/opensource/rtmessage" revision="rdk-next"/>
     <project name="rdkc/components/opensource/thumbnail" revision="rdk-next"/>
     <project name="rdkc/devices/raspberrypi/mediastreamer" revision="rdk-next"/>
-    <project name="rdkc/devices/raspberrypi/tdkc" revision="rdk-next"/>
+    <project name="rdkc/devices/raspberrypi/tdkc" path="rdkc/tools/tdkc/platform/raspberrypi" revision="rdk-next"/>
+    <project name="rdkc/tools/tdkc" revision="rdk-next"/>
 </manifest>
