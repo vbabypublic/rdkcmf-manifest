@@ -34,6 +34,7 @@
     <project name="rdkc/components/opensource/httpClients" revision="rdk-next"/>
     <project name="rdkc/components/opensource/ledmgr" revision="rdk-next"/>
     <project name="rdkc/components/opensource/plugins" revision="rdk-next"/>
+    <project name="rdkc/components/opensource/rms" revision="rdk-next"/>
     <project name="rdkc/components/opensource/rtmessage" revision="rdk-next"/>
     <project name="rdkc/components/opensource/thumbnail" revision="rdk-next"/>
     <project name="rdkc/devices/raspberrypi/mediastreamer" revision="rdk-next"/>
