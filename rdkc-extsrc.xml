@@ -30,7 +30,6 @@
     <project name="rdk/devices/raspberrypi/sysint" path="rdk/components/generic/sysint/devicerpi" revision="rdk-next"/>
     <project name="rdkc/components/opensource/configMgr" revision="rdk-next"/>
     <project name="rdkc/components/opensource/cvr" revision="rdk-next"/>
-    <project name="rdkc/components/opensource/ems" revision="rdk-next"/>
     <project name="rdkc/components/opensource/httpClients" revision="rdk-next"/>
     <project name="rdkc/components/opensource/ledmgr" revision="rdk-next"/>
     <project name="rdkc/components/opensource/plugins" revision="rdk-next"/>
