@@ -10,6 +10,7 @@
     <project name="components/opensource/gdbus-client"/>
     <project name="components/opensource/rbus" revision="rdk-next"/>
     <project name="components/opensource/rbuscore" revision="rdk-next"/>
+    <project name="plume-design/meta-rdk-opensync" remote="github" path="meta-rdk-opensync" revision="osync_2.0.5"/>
     <project name="rdk/components/generic/breakpad_wrapper" revision="rdk-next"/>
     <project name="rdk/components/generic/crashupload" revision="rdk-next"/>
     <project name="rdk/components/generic/dca" revision="rdk-next"/>
@@ -29,9 +30,7 @@
     <project name="rdk/components/generic/xconf-simulator" revision="rdk-next"/>
     <project name="rdk/components/generic/xupnp" revision="rdk-next"/>
     <project name="rdk/components/opensource/rtmessage" revision="rdk-next"/>
-    <project name="rdk/devices/intel-x86-pc/rdkemulator/tdk" path="rdk/tools/tdk/platform/emulator" revision="rdk-next"/>
     <project name="rdk/devices/raspberrypi/webpa-client" revision="rdk-next"/>
-    <project name="rdk/tools/tdk" revision="rdk-next"/>
     <project name="rdkb/components/generic/CcspLogAgent" revision="rdk-next"/>
     <project name="rdkb/components/generic/harvester" revision="rdk-next"/>
     <project name="rdkb/components/generic/mtu_modifier" revision="rdk-next"/>
@@ -39,6 +38,7 @@
     <project name="rdkb/components/generic/servicemanager" revision="rdk-next"/>
     <project name="rdkb/components/generic/sso" revision="rdk-next"/>
     <project name="rdkb/components/generic/startParodus" revision="rdk-next"/>
+    <project name="rdkb/components/opensource/ccsp/CcspAdvSecurity" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspCMAgent" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspCommonLibrary" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspCr" revision="rdk-next"/>

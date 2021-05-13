@@ -7,5 +7,6 @@
     <remote name="openembedded" fetch="https://git.openembedded.org" review=""/>
     <default remote="cmf" revision="master" sync-j="2"/>
     <include name="oe-layers.xml"/>
+    <project name="plume-design/meta-rdk-opensync" remote="github" path="meta-rdk-opensync" revision="osync_2.0.5"/>
     <project name="rdkb/docs"/>
 </manifest>

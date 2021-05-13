@@ -14,7 +14,6 @@
     <project name="rdk/components/generic/sys_mon_tools/sys_resource" revision="rdk-next"/>
     <project name="rdk/components/generic/syslog_helper" revision="rdk-next"/>
     <project name="rdk/components/generic/xupnp" revision="rdk-next"/>
-    <project name="rdk/tools/tdk" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/halinterface" revision="rdk-next"/>
     <project name="rdkcentral/meta-turris" remote="github" path="meta-turris"/>
     <project name="rdkcentral/rdkb-turris-hal" remote="github" path="rdkb/devices/turris/hal"/>

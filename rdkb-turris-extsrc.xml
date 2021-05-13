@@ -31,9 +31,7 @@
     <project name="rdk/components/generic/xconf-simulator" revision="rdk-next"/>
     <project name="rdk/components/generic/xupnp" revision="rdk-next"/>
     <project name="rdk/components/opensource/rtmessage" revision="rdk-next"/>
-    <project name="rdk/devices/intel-x86-pc/rdkemulator/tdk" path="rdk/tools/tdk/platform/emulator" revision="rdk-next"/>
     <project name="rdk/devices/raspberrypi/webpa-client" revision="rdk-next"/>
-    <project name="rdk/tools/tdk" revision="rdk-next"/>
     <project name="rdkb/components/generic/CcspLogAgent" revision="rdk-next"/>
     <project name="rdkb/components/generic/harvester" revision="rdk-next"/>
     <project name="rdkb/components/generic/mtu_modifier" revision="rdk-next"/>
@@ -41,6 +39,7 @@
     <project name="rdkb/components/generic/servicemanager" revision="rdk-next"/>
     <project name="rdkb/components/generic/sso" revision="rdk-next"/>
     <project name="rdkb/components/generic/startParodus" revision="rdk-next"/>
+    <project name="rdkb/components/opensource/ccsp/CcspAdvSecurity" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspCMAgent" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspCommonLibrary" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspCr" revision="rdk-next"/>
@@ -90,6 +89,7 @@
     <project name="rdkb/devices/rdkbemu/ccsp/rdkb" path="rdkb/components/opensource/ccsp/Utopia/devices" revision="rdk-next"/>
     <project name="rdkb/devices/rdkbemu/ccsp/rdkb" path="rdkb/components/opensource/ccsp/hotspot/devices" revision="rdk-next"/>
     <project name="rdkb/devices/rdkbemu/rdkbemu_xb3" path="rdkb/components/opensource/ccsp/xb3" revision="rdk-next"/>
+    <project name="rdkb/devices/turris/tdkb" path="rdkb/tools/tdkb/platform/turris" revision="rdk-next"/>
     <project name="rdkb/docs"/>
     <project name="rdkb/tools/tdkb" revision="rdk-next"/>
     <project name="rdkcentral/meta-turris" remote="github" path="meta-turris"/>
