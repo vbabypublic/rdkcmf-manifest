@@ -102,5 +102,4 @@
     <project name="rdkb/devices/rdkbemu/rdkbemu_xb3" path="rdkb/components/opensource/ccsp/xb3" revision="rdk-next"/>
     <project name="rdkb/docs"/>
     <project name="rdkb/tools/tdkb" revision="rdk-next"/>
-    <project name="rdkcentral/zilker-sdk" remote="github" path="components/opensource/zilker" revision="main"/>
 </manifest>

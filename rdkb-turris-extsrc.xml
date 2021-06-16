@@ -102,5 +102,4 @@
     <project name="rdkb/tools/tdkb" revision="rdk-next"/>
     <project name="rdkcentral/meta-turris" remote="github" path="meta-turris"/>
     <project name="rdkcentral/rdkb-turris-hal" remote="github" path="rdkb/devices/turris/hal"/>
-    <project name="rdkcentral/zilker-sdk" remote="github" path="components/opensource/zilker" revision="main"/>
 </manifest>
