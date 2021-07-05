@@ -12,6 +12,7 @@
     <project name="components/opensource/rbus" revision="rdk-next"/>
     <project name="components/opensource/rbuscore" revision="rdk-next"/>
     <project name="plume-design/meta-rdk-opensync" remote="github" path="meta-rdk-opensync" revision="osync_2.0.5"/>
+    <project name="rdk/components/generic/WebconfigFramework" revision="rdk-next"/>
     <project name="rdk/components/generic/breakpad_wrapper" revision="rdk-next"/>
     <project name="rdk/components/generic/crashupload" revision="rdk-next"/>
     <project name="rdk/components/generic/dca" revision="rdk-next"/>
