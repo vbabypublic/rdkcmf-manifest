@@ -72,6 +72,8 @@
     <project name="rdkb/components/opensource/ccsp/MeshAgent" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/PowerManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/RdkGponManager" revision="rdk-next"/>
+    <project name="rdkb/components/opensource/ccsp/RdkWanManager" revision="rdk-next"/>
+    <project name="rdkb/components/opensource/ccsp/RdkXdslManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/TestAndDiagnostic" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/Utopia" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/Xconf" revision="rdk-next"/>
