@@ -21,5 +21,9 @@
     <project name="rdk/components/generic/syslog_helper" revision="rdk-next"/>
     <project name="rdk/components/generic/xupnp" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/halinterface" revision="rdk-next"/>
+    <project name="rdkb/devices/raspberrypi/hal" path="rdkb/components/opensource/ccsp/hal/source/dhcpv4c/devices" revision="rdk-next"/>
+    <project name="rdkb/devices/raspberrypi/hal" path="rdkb/components/opensource/ccsp/hal/source/ethsw/devices" revision="rdk-next"/>
+    <project name="rdkb/devices/raspberrypi/hal" path="rdkb/components/opensource/ccsp/hal/source/platform/devices" revision="rdk-next"/>
+    <project name="rdkb/devices/raspberrypi/hal" path="rdkb/components/opensource/ccsp/hal/source/wifi/devices" revision="rdk-next"/>
     <project name="rdkb/devices/raspberrypi/hal" revision="rdk-next"/>
 </manifest>

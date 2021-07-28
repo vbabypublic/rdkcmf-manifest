@@ -72,6 +72,7 @@
     <project name="rdkb/components/opensource/ccsp/MeshAgent" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/PowerManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/RdkGponManager" revision="rdk-next"/>
+    <project name="rdkb/components/opensource/ccsp/RdkPlatformManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/RdkPppManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/RdkTelcoVoiceManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/RdkVlanBridgingManager" revision="rdk-next"/>
