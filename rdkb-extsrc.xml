@@ -29,6 +29,7 @@
     <project name="rdk/components/generic/rdk-oe/meta-rdk-broadband" path="meta-rdk-broadband" revision="rdk-next"/>
     <project name="rdk/components/generic/rdk-oe/meta-rdk-ext" path="meta-rdk-ext" revision="rdk-next"/>
     <project name="rdk/components/generic/rdk_logger" revision="rdk-next"/>
+    <project name="rdk/components/generic/rdkssa" revision="rdk-next"/>
     <project name="rdk/components/generic/rdm" revision="rdk-next"/>
     <project name="rdk/components/generic/rfc" revision="rdk-next"/>
     <project name="rdk/components/generic/sys_mon_tools/mem_analyser_tools" revision="rdk-next"/>
@@ -114,4 +115,5 @@
     <project name="rdkb/devices/rdkbemu/rdkbemu_xb3" path="rdkb/components/opensource/ccsp/xb3" revision="rdk-next"/>
     <project name="rdkb/docs"/>
     <project name="rdkb/tools/tdkb" revision="rdk-next"/>
+    <project name="rdkcentral/hal-wifi-cfg80211" remote="github" path="components/opensource/hal-wifi-cfg80211"/>
 </manifest>

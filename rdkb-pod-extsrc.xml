@@ -26,4 +26,5 @@
     <project name="rdkb/devices/raspberrypi/hal" path="rdkb/components/opensource/ccsp/hal/source/platform/devices" revision="rdk-next"/>
     <project name="rdkb/devices/raspberrypi/hal" path="rdkb/components/opensource/ccsp/hal/source/wifi/devices" revision="rdk-next"/>
     <project name="rdkb/devices/raspberrypi/hal" revision="rdk-next"/>
+    <project name="rdkcentral/hal-wifi-cfg80211" remote="github" path="components/opensource/hal-wifi-cfg80211"/>
 </manifest>
