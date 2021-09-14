@@ -7,7 +7,6 @@
     <remote name="openembedded" fetch="https://git.openembedded.org" review=""/>
     <default remote="cmf" revision="master" sync-j="2"/>
     <include name="oe-layers.xml"/>
-    <project name="Freescale/meta-freescale" remote="github" path="meta-freescale" revision="dunfell" upstream="dunfell"/>
     <project name="components/opensource/RDK_apps" revision="rdk-next"/>
     <project name="components/opensource/gdbus-client"/>
     <project name="components/opensource/rbus" revision="rdk-next"/>
