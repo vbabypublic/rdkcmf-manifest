@@ -116,4 +116,5 @@
     <project name="rdkcentral/rdkb-turris-hal" remote="github" path="rdkb/components/opensource/ccsp/hal/source/ethsw/devices_turris"/>
     <project name="rdkcentral/rdkb-turris-hal" remote="github" path="rdkb/components/opensource/ccsp/hal/source/platform/devices_turris"/>
     <project name="rdkcentral/rdkb-turris-hal" remote="github" path="rdkb/devices/turris/hal"/>
+    <project name="rdkcentral/zilker-sdk" remote="github" path="components/opensource/zilker-sdk" revision="main"/>
 </manifest>
