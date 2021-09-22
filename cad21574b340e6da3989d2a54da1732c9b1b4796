@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dd68b623_8bfc6251",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000003
+      },
+      "writtenOn": "2021-09-22T08:20:56Z",
+      "side": 1,
+      "message": "Please update the existing manifest instead of adding new ones.\nWe do not want to get them to use manifests that will not exist in releases.",
+      "revId": "cad21574b340e6da3989d2a54da1732c9b1b4796",
+      "serverId": "f53e107a-f6b2-4b25-8f39-b455c25fa705"
+    }
+  ]
+}
