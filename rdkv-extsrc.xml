@@ -28,6 +28,7 @@
     <project name="rdk/components/generic/appmanager" revision="rdk-next"/>
     <project name="rdk/components/generic/audiocapturemgr" revision="rdk-next"/>
     <project name="rdk/components/generic/audioserver" revision="rdk-next"/>
+    <project name="rdk/components/generic/blercudaemon" revision="rdk-next"/>
     <project name="rdk/components/generic/bluetooth" revision="rdk-next"/>
     <project name="rdk/components/generic/bluetooth_leAppMgr" revision="rdk-next"/>
     <project name="rdk/components/generic/bluetooth_mgr" revision="rdk-next"/>
