@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "867b17ed_3a68d25a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1008013
+      },
+      "writtenOn": "2021-11-09T12:23:43Z",
+      "side": 1,
+      "message": "Temporary CL for IPSTB in AMLOGIC\nIn progress",
+      "revId": "49deee63524f7fc7f058bf991bbedafd72ab1f75",
+      "serverId": "f53e107a-f6b2-4b25-8f39-b455c25fa705"
+    }
+  ]
+}
