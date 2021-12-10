@@ -141,5 +141,5 @@
     <project name="rdkcentral/RDKShell" remote="github" path="components/opensource/RDKShell"/>
     <project name="rdkcentral/control-vendor-rdk" remote="github" path="rdk/components/generic/control/cpc" revision="main"/>
     <project name="rdkcentral/tr69-datamodel" remote="github" path="components/generic/tr69/platform/rpi" revision="main"/>
-    <project name="rdkcentral/xdialserver" remote="github" path="components/opensource/xdialserver"/>
+    <project name="rdkcentral/xdialserver" remote="github" path="components/opensource/xdialserver" revision="stable2"/>
 </manifest>
