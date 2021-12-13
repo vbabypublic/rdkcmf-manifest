@@ -127,18 +127,18 @@
     <project name="rdk/devices/intel-x86-pc/rdkemulator/gst-plugins-rdk/playersinkbin" revision="rdk-next"/>
     <project name="rdk/devices/intel-x86-pc/rdkemulator/gst-plugins-rdk/qamtunersrc" revision="rdk-next"/>
     <project name="rdk/devices/intel-x86-pc/rdkemulator/mfrlibs" revision="rdk-next"/>
-    <project name="rdk/devices/intel-x86-pc/rdkemulator/tdk" path="rdk/tools/tdk/platform/emulator" revision="rdk-next"/>
+    <project name="rdk/devices/intel-x86-pc/rdkemulator/tdk" path="rdkv/tools/tdkv/platform/emulator" revision="rdk-next"/>
     <project name="rdk/devices/opensource/raspberrypi/sysint" path="rdk/components/opensource/sysint/devicerpi" revision="rdk-next"/>
     <project name="rdk/devices/raspberrypi/devicesettings" revision="rdk-next"/>
     <project name="rdk/devices/raspberrypi/gst-plugins-rdk/playersinkbin" revision="rdk-next"/>
     <project name="rdk/devices/raspberrypi/iarmmgrs" revision="rdk-next"/>
     <project name="rdk/devices/raspberrypi/mfrlibs" revision="rdk-next"/>
-    <project name="rdk/devices/raspberrypi/tdk" path="rdk/tools/tdk/platform/raspberrypi" revision="rdk-next"/>
+    <project name="rdk/devices/raspberrypi/tdk" path="rdkv/tools/tdkv/platform/raspberrypi" revision="rdk-next"/>
     <project name="rdk/devices/raspberrypi/webpa-client" revision="rdk-next"/>
     <project name="rdk/devices/raspberrypi/wifi" revision="rdk-next"/>
-    <project name="rdk/tools/tdk" revision="rdk-next"/>
     <project name="rdkcentral/RDKShell" remote="github" path="components/opensource/RDKShell"/>
     <project name="rdkcentral/control-vendor-rdk" remote="github" path="rdk/components/generic/control/cpc" revision="main"/>
     <project name="rdkcentral/tr69-datamodel" remote="github" path="components/generic/tr69/platform/rpi" revision="main"/>
     <project name="rdkcentral/xdialserver" remote="github" path="components/opensource/xdialserver" revision="stable2"/>
+    <project name="rdkv/tools/tdkv" revision="rdk-next"/>
 </manifest>
