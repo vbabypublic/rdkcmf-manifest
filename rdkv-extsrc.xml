@@ -129,6 +129,7 @@
     <project name="rdk/devices/intel-x86-pc/rdkemulator/gst-plugins-rdk/qamtunersrc" revision="rdk-next"/>
     <project name="rdk/devices/intel-x86-pc/rdkemulator/mfrlibs" revision="rdk-next"/>
     <project name="rdk/devices/intel-x86-pc/rdkemulator/tdk" path="rdkv/tools/tdkv/platform/emulator" revision="rdk-next"/>
+    <project name="rdk/devices/opensource/intel-x86-pc/emulator/sysint" path="rdk/components/opensource/sysint/device" revision="rdk-next"/>
     <project name="rdk/devices/opensource/raspberrypi/sysint" path="rdk/components/opensource/sysint/devicerpi" revision="rdk-next"/>
     <project name="rdk/devices/raspberrypi/devicesettings" revision="rdk-next"/>
     <project name="rdk/devices/raspberrypi/gst-plugins-rdk/playersinkbin" revision="rdk-next"/>
