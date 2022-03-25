@@ -59,6 +59,7 @@
     <project name="rdk/components/generic/lxc-container-generator"/>
     <project name="rdk/components/generic/lxccpid"/>
     <project name="rdk/components/generic/media_utils" revision="rdk-next"/>
+    <project name="rdk/components/generic/mediaframework" revision="rdk-next"/>
     <project name="rdk/components/generic/mfrlibs" revision="rdk-next"/>
     <project name="rdk/components/generic/mocahal" revision="rdk-next"/>
     <project name="rdk/components/generic/netmonitor" revision="rdk-next"/>
