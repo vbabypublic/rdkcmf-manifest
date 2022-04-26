@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "33c20016_23b347d0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1005620
+      },
+      "writtenOn": "2022-04-26T14:56:44Z",
+      "side": 1,
+      "message": "Dont merge. This is a test commit",
+      "revId": "bdf103323d4dd173d469be3f868856329c0af35e",
+      "serverId": "f53e107a-f6b2-4b25-8f39-b455c25fa705"
+    }
+  ]
+}
