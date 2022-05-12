@@ -84,6 +84,8 @@
     <project name="rdk/components/generic/rmf_tools/generate_si_cache" revision="rdk-next"/>
     <project name="rdk/components/generic/rmf_tools/tenableHDCP" revision="rdk-next"/>
     <project name="rdk/components/generic/rne" revision="rdk-next"/>
+    <project name="rdk/components/generic/streamfs" revision="rdk-next"/>
+    <project name="rdk/components/generic/streamfs_fcc" revision="rdk-next"/>
     <project name="rdk/components/generic/sys_mon_tools/analyzers/scripts/host" revision="rdk-next"/>
     <project name="rdk/components/generic/sys_mon_tools/analyzers/scripts/target" revision="rdk-next"/>
     <project name="rdk/components/generic/sys_mon_tools/hostdataconverter" revision="rdk-next"/>
