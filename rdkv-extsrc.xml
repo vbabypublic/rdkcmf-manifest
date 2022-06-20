@@ -127,6 +127,8 @@
     <project name="rdk/components/opensource/gstreamer-direct-platform" revision="rdk-next"/>
     <project name="rdk/components/opensource/rtmessage" revision="rdk-next"/>
     <project name="rdk/components/opensource/sysint" revision="rdk-next"/>
+    <project name="rdk/components/opensource/tvsettings" revision="rdk-next"/>
+    <project name="rdk/components/opensource/tvsettings/stubs" revision="rdk-next"/>
     <project name="rdk/devices/intel-x86-pc/emulator/devicesettings" revision="rdk-next"/>
     <project name="rdk/devices/intel-x86-pc/emulator/iarmmgrs" revision="rdk-next"/>
     <project name="rdk/devices/intel-x86-pc/emulator/rdkbrowser" path="rdk/components/generic/rdkbrowser/platform/rdkemulator" revision="rdk-next"/>
