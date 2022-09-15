@@ -79,6 +79,7 @@
     <project name="rdk/components/generic/rdkbrowser" revision="rdk-next"/>
     <project name="rdk/components/generic/rdkbrowser2" revision="rdk-next"/>
     <project name="rdk/components/generic/rdkmediaplayer" revision="rdk-next"/>
+    <project name="rdk/components/generic/rdkssa" revision="rdk-next"/>
     <project name="rdk/components/generic/rdkversion" revision="rdk-next"/>
     <project name="rdk/components/generic/rdkx_logger" revision="rdk-next"/>
     <project name="rdk/components/generic/rdm" revision="rdk-next"/>
