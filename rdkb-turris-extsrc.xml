@@ -11,7 +11,7 @@
     <project name="components/opensource/gdbus-client"/>
     <project name="components/opensource/rbus" revision="rdk-next"/>
     <project name="components/opensource/rbuscore" revision="rdk-next"/>
-    <project name="plume-design/meta-rdk-opensync" remote="github" path="meta-rdk-opensync" revision="osync_3.2.7"/>
+    <project name="plume-design/meta-rdk-opensync" remote="github" path="meta-rdk-opensync" revision="osync_4.4.0"/>
     <project name="rdk/components/generic/OvsAgent" revision="rdk-next"/>
     <project name="rdk/components/generic/WebconfigFramework" revision="rdk-next"/>
     <project name="rdk/components/generic/breakpad_wrapper" revision="rdk-next"/>
