@@ -11,6 +11,7 @@
     <project name="components/generic/rdk-oe/meta-cmf-qt5" path="meta-cmf-qt5" revision="rdk-next"/>
     <project name="components/generic/rdk-oe/meta-cmf-video" path="meta-cmf-video" revision="rdk-next"/>
     <project name="components/generic/rdk-oe/meta-rdk-camera" path="meta-rdk-camera" revision="rdk-next"/>
+    <project name="rdk/components/generic/breakpad_wrapper" revision="rdk-next"/>
     <project name="rdk/components/generic/crashupload" revision="rdk-next"/>
     <project name="rdk/components/generic/iarmbus" revision="rdk-next"/>
     <project name="rdk/components/generic/libSyscallWrapper" revision="rdk-next"/>
