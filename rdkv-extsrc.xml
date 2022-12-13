@@ -14,8 +14,6 @@
     <project name="components/opensource/gdbus-client"/>
     <project name="components/opensource/patches/qtbase-5.1.1" path="meta-cmf-qt5/recipes-qt/qt5/qtbase-5.1.1" revision="rdk-next"/>
     <project name="components/opensource/patches/qtwebsockets-0.9.0" path="meta-cmf-qt5/recipes-qt/qt5/qtwebsockets-5.1.1" revision="rdk-next"/>
-    <project name="components/opensource/rbus" revision="rdk-next"/>
-    <project name="components/opensource/rbuscore" revision="rdk-next"/>
     <project name="components/opensource/rpcserver"/>
     <project name="components/opensource/v4l2test"/>
     <project name="components/opensource/wayland-egl-icegdl"/>
@@ -128,7 +126,6 @@
     <project name="rdk/components/generic/xrpSMEngine" revision="rdk-next"/>
     <project name="rdk/components/generic/xupnp" revision="rdk-next"/>
     <project name="rdk/components/opensource/gstreamer-direct-platform" revision="rdk-next"/>
-    <project name="rdk/components/opensource/rtmessage" revision="rdk-next"/>
     <project name="rdk/components/opensource/sysint" revision="rdk-next"/>
     <project name="rdk/components/opensource/tvsettings" revision="rdk-next"/>
     <project name="rdk/components/opensource/tvsettings/stubs" revision="rdk-next"/>

@@ -8,8 +8,6 @@
     <default remote="cmf" revision="master" sync-j="2"/>
     <include name="oe-layers.xml"/>
     <project name="components/opensource/gdbus-client"/>
-    <project name="components/opensource/rbus" revision="rdk-next"/>
-    <project name="components/opensource/rbuscore" revision="rdk-next"/>
     <project name="plume-design/meta-rdk-opensync" remote="github" path="meta-rdk-opensync" revision="osync_2.0.5"/>
     <project name="rdk/components/generic/OvsAgent" revision="rdk-next"/>
     <project name="rdk/components/generic/WebconfigFramework" revision="rdk-next"/>
@@ -40,7 +38,6 @@
     <project name="rdk/components/generic/xconf-simulator" revision="rdk-next"/>
     <project name="rdk/components/generic/xupnp" revision="rdk-next"/>
     <project name="rdk/components/opensource/ipoe_health_check" revision="rdk-next"/>
-    <project name="rdk/components/opensource/rtmessage" revision="rdk-next"/>
     <project name="rdk/devices/raspberrypi/webpa-client" revision="rdk-next"/>
     <project name="rdkb/components/generic/CcspLogAgent" revision="rdk-next"/>
     <project name="rdkb/components/generic/harvester" revision="rdk-next"/>
