@@ -113,6 +113,7 @@
     <project name="rdkcentral/RdkEasyMeshControllerSSP" remote="github" path="rdkb/components/opensource/ccsp/RdkEasyMeshController/ssp" revision="main"/>
     <project name="rdkcentral/hal-wifi-cfg80211" remote="github" path="components/opensource/hal-wifi-cfg80211"/>
     <project name="rdkcentral/meta-turris" remote="github" path="meta-turris"/>
+    <project name="rdkcentral/rbus" remote="github" path="components/opensource/rbus" revision="main"/>
     <project name="rdkcentral/rdkb-turris-hal" remote="github" path="rdkb/components/opensource/ccsp/hal/source/dhcpv4c/devices_turris"/>
     <project name="rdkcentral/rdkb-turris-hal" remote="github" path="rdkb/components/opensource/ccsp/hal/source/ethsw/devices_turris"/>
     <project name="rdkcentral/rdkb-turris-hal" remote="github" path="rdkb/components/opensource/ccsp/hal/source/platform/devices_turris"/>
