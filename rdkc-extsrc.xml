@@ -38,5 +38,5 @@
     <project name="rdkc/devices/raspberrypi/mediastreamer" revision="rdk-next"/>
     <project name="rdkc/devices/raspberrypi/tdkc" path="rdkc/tools/tdkc/platform/raspberrypi" revision="rdk-next"/>
     <project name="rdkc/tools/tdkc" revision="rdk-next"/>
-    <project name="rdkcentral/rbus" remote="github" path="components/opensource/rbus" revision="main"/>
+    <project name="rdkcentral/rbus" remote="github" path="components/opensource/rbus" revision="rbus-2.0"/>
 </manifest>
