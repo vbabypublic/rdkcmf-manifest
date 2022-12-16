@@ -147,7 +147,7 @@
     <project name="rdk/devices/raspberrypi/wifi" revision="rdk-next"/>
     <project name="rdkcentral/RDKShell" remote="github" path="components/opensource/RDKShell"/>
     <project name="rdkcentral/control-vendor-rdk" remote="github" path="rdk/components/generic/control/cpc" revision="main"/>
-    <project name="rdkcentral/rbus" remote="github" path="components/opensource/rbus" revision="main"/>
+    <project name="rdkcentral/rbus" remote="github" path="components/opensource/rbus" revision="rbus-2.0"/>
     <project name="rdkcentral/rialto" remote="github" path="components/opensource/rialto"/>
     <project name="rdkcentral/rialto-gstreamer" remote="github" path="components/opensource/rialto-gstreamer"/>
     <project name="rdkcentral/rialto-ocdm" remote="github" path="components/opensource/rialto-ocdm"/>
