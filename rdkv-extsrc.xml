@@ -151,7 +151,7 @@
     <project name="rdkcentral/rialto" remote="github" path="components/opensource/rialto"/>
     <project name="rdkcentral/rialto-gstreamer" remote="github" path="components/opensource/rialto-gstreamer"/>
     <project name="rdkcentral/rialto-ocdm" remote="github" path="components/opensource/rialto-ocdm"/>
-    <project name="rdkcentral/rtRemote" remote="github" path="components/opensource/rtRemote"/>
+    <project name="rdkcentral/rtRemote" remote="github" path="components/opensource/rtRemote" revision="release"/>
     <project name="rdkcentral/smartmon" remote="github" path="components/opensource/smartmon" revision="main"/>
     <project name="rdkcentral/tr69-datamodel" remote="github" path="components/generic/tr69/platform/rpi" revision="main"/>
     <project name="rdkcentral/xdialserver" remote="github" path="components/opensource/xdialserver" revision="stable2"/>
