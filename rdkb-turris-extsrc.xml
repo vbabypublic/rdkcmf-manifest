@@ -85,6 +85,7 @@
     <project name="rdkb/components/opensource/ccsp/Utopia" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/Xconf" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/hal" revision="rdk-next"/>
+    <project name="rdkb/components/opensource/ccsp/hal/rdk-wifi-hal" path="rdkb/components/opensource/ccsp/rdk-wifi-hal" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/halinterface" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/hotspot" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/sysint" revision="rdk-next"/>
