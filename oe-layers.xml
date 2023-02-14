@@ -7,8 +7,6 @@
     <project name="rdk/components/opensource/oe/meta-openembedded" path="meta-openembedded" revision="rdk/dunfell"/>
     <project name="rdk/components/opensource/oe/meta-python2" path="meta-python2" revision="dunfell"/>
     <project name="rdk/components/opensource/oe/meta-qt5" path="meta-qt5" revision="rdk/morty"/>
-    <project name="rdk/components/opensource/oe/meta-raspberrypi" path="meta-raspberrypi" revision="dunfell"/>
-    <project name="rdk/components/opensource/oe/meta-rtlwifi" path="meta-rtlwifi" revision="rdk/morty"/>
     <project name="rdk/components/opensource/oe/meta-virtualization" path="meta-virtualization" revision="dunfell"/>
     <project name="rdk/components/opensource/oe/openembedded-core" path="openembedded-core" revision="rdk/dunfell"/>
 </manifest>
