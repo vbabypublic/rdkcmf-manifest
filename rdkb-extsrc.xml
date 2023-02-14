@@ -38,6 +38,8 @@
     <project name="rdk/components/generic/xconf-simulator" revision="rdk-next"/>
     <project name="rdk/components/generic/xupnp" revision="rdk-next"/>
     <project name="rdk/components/opensource/ipoe_health_check" revision="rdk-next"/>
+    <project name="rdk/components/opensource/oe/meta-raspberrypi" path="meta-raspberrypi" revision="rdk/morty"/>
+    <project name="rdk/components/opensource/oe/meta-rtlwifi" path="meta-rtlwifi" revision="rdk/morty"/>
     <project name="rdk/devices/raspberrypi/webpa-client" revision="rdk-next"/>
     <project name="rdkb/components/generic/CcspLogAgent" revision="rdk-next"/>
     <project name="rdkb/components/generic/harvester" revision="rdk-next"/>
