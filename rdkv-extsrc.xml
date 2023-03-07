@@ -7,7 +7,6 @@
     <remote name="openembedded" fetch="https://git.openembedded.org" review=""/>
     <default remote="cmf" revision="master" sync-j="2"/>
     <include name="oe-layers.xml"/>
-    <project name="Freescale/meta-freescale" remote="github" path="meta-freescale" revision="dunfell" upstream="dunfell"/>
     <project name="components/generic/rdk-oe/meta-cmf-qt5" path="meta-cmf-qt5" revision="rdk-next"/>
     <project name="components/generic/rdk-oe/meta-cmf-video" path="meta-cmf-video" revision="rdk-next"/>
     <project name="components/opensource/RDK_apps" revision="rdk-next"/>
