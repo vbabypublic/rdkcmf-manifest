@@ -108,7 +108,6 @@
     <project name="rdk/components/generic/trm" revision="rdk-next"/>
     <project name="rdk/components/generic/ttsengine" revision="rdk-next"/>
     <project name="rdk/components/generic/wifi" revision="rdk-next"/>
-    <project name="rdk/components/generic/xconf-simulator" revision="rdk-next"/>
     <project name="rdk/components/generic/xr-fdc" revision="rdk-next"/>
     <project name="rdk/components/generic/xr-speech-router" revision="rdk-next"/>
     <project name="rdk/components/generic/xr-speech-vrex" revision="rdk-next"/>
