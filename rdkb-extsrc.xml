@@ -73,6 +73,7 @@
     <project name="rdkb/components/opensource/ccsp/GwProvApp-EthWan" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/GwProvApp-ePON" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/MeshAgent" revision="rdk-next"/>
+    <project name="rdkb/components/opensource/ccsp/OneWifi" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/PowerManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/RdkCellularManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/RdkGponManager" revision="rdk-next"/>
