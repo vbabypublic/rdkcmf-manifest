@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote fetch="https://code.rdkcentral.com/r/" name="cmf" review="https://code.rdkcentral.com/r/"/>
+  <remote fetch="https://github.com" name="github"/>
+  <remote fetch="https://git.openembedded.org" name="openembedded"/>
+  <remote fetch="https://code.rdkcentral.com/r/collaboration/soc/amlogic/" name="rdk-amlogic"/>
+  <remote fetch="http://git.yoctoproject.org/git" name="yocto"/>
+  <default remote="cmf" revision="master" sync-j="2"/>
+ 
+  <project name="public-digitalbeat/meta-aml-digitalbeat" path="meta-aml-digitalbeat" remote="github" revision="RDK-BSP-866" />
+  <project name="public-digitalbeat/meta-aml-meson" path="meta-amlogic" remote="github" revision="amlogic-ref-dunfell-rdkservices-google-open-bsp-866"/>
+  <project dest-branch="rdk-next" name="rdk/components/generic/rdk-oe/meta-rdk-amlogic" path="meta-rdk-amlogic" revision="rdk-next" upstream="rdk-next"/>
+  <project dest-branch="rdk-next" name="rdk/components/generic/rdk-oe/meta-rdk-bsp-amlogic" path="meta-rdk-bsp-amlogic" revision="rdk-next" upstream="rdk-next"/>
+
+  <project dest-branch="rdk-next" name="components/generic/rdk-oe/meta-cmf-qt5" path="meta-cmf-qt5" revision="d8d2d0e5f8b83db8bad3dff4b7fce922cd581446" upstream="rdk-next"/>
+  <project dest-branch="rdk-next" name="components/generic/rdk-oe/meta-cmf-video" path="meta-cmf-video" revision="31195d23e0e195eadf1e20efe4af7c3bd6b7c3c7" upstream="rdk-next"/>
+  <project dest-branch="rdk-next" name="components/opensource/patches/qtbase-5.1.1" path="meta-cmf-qt5/recipes-qt/qt5/qtbase-5.1.1" revision="510160a21dcbc26bd00246841d10964e9ff497b9" upstream="rdk-next"/>
+  <project dest-branch="rdk-next" name="components/opensource/patches/qtwebsockets-0.9.0" path="meta-cmf-qt5/recipes-qt/qt5/qtwebsockets-5.1.1" revision="cef3ca80751b888b56ed281a07e6f8fa059cf313" upstream="rdk-next"/>
+  <project dest-branch="dunfell" name="meta-security" remote="yocto" revision="93232ae6d52b0d1968aa0ce69fa745e85e3bbc6b"/>
+  <project dest-branch="rdk-next" name="rdk/components/generic/rdk-oe/meta-cmf" path="meta-cmf" revision="d846c764e3f04437ef44804460550bb3ce6cab35" upstream="rdk-next"/>
+  <project dest-branch="rdk-next" name="rdk/components/generic/rdk-oe/meta-rdk" path="meta-rdk" revision="041f087b58ac43e8c23f2bb04da4bf69a0687a40" upstream="rdk-next"/>
+  <project dest-branch="rdk-next" name="rdk/components/generic/rdk-oe/meta-rdk-ext" path="meta-rdk-ext" revision="19efc49bf7826b02b65db81a5e02caed1c87db7e" upstream="rdk-next"/>
+  <project dest-branch="rdk-next" name="rdk/components/generic/rdk-oe/meta-rdk-video" path="meta-rdk-video" revision="ed6ea360d895b3aaed44c3dcbdbcb95d8a2f756a" upstream="rdk-next"/>
+  <project dest-branch="1.46" name="rdk/components/opensource/oe/bitbake" path="openembedded-core/bitbake" revision="0784db7dd0fef6f0621ad8d74372f44e87fef950" upstream="1.46"/>
+  <project dest-branch="dunfell" name="rdk/components/opensource/oe/meta-gplv2" path="meta-gplv2" revision="60b251c25ba87e946a0ca4cdc8d17b1cb09292ac" upstream="dunfell"/>
+  <project dest-branch="rdk/dunfell" name="rdk/components/opensource/oe/meta-openembedded" path="meta-openembedded" revision="7bcb907ec5c0746fb449f291206a32e5417fd9ce" upstream="rdk/dunfell"/>
+  <project dest-branch="dunfell" name="rdk/components/opensource/oe/meta-python2" path="meta-python2" revision="b901080cf57d9a7f5476ab4d96e56c30db8170a8" upstream="dunfell"/>
+  <project dest-branch="rdk/morty" name="rdk/components/opensource/oe/meta-qt5" path="meta-qt5" revision="ccb343e4db6c6b559be0fc74a16cbb8e0f383819" upstream="rdk/morty"/>
+  <project dest-branch="dunfell" name="rdk/components/opensource/oe/meta-virtualization" path="meta-virtualization" revision="f6b88c1d2f515ffac90457c0d649d6c805fff736" upstream="dunfell"/>
+  <project dest-branch="rdk/dunfell" name="rdk/components/opensource/oe/openembedded-core" path="openembedded-core" revision="92985bed6718a81e21c6286a7cac839ddcb2377b" upstream="rdk/dunfell"/>
+</manifest>
