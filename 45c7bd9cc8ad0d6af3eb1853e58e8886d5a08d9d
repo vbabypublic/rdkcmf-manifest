@@ -1,0 +1,22 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aa526b7b_09c87317",
+        "filename": "aml_ipstb_google_rdk_starboard-open.conf",
+        "patchSetId": 1
+      },
+      "lineNbr": 162,
+      "author": {
+        "id": 1000499
+      },
+      "writtenOn": "2023-08-17T11:47:43Z",
+      "side": 1,
+      "message": "git-secrets has detected a dubious pattern in this line",
+      "tag": "git-secrets",
+      "revId": "45c7bd9cc8ad0d6af3eb1853e58e8886d5a08d9d",
+      "serverId": "f53e107a-f6b2-4b25-8f39-b455c25fa705"
+    }
+  ]
+}
