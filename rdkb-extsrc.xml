@@ -13,6 +13,7 @@
     <project name="rdk/components/generic/OvsAgent" revision="rdk-next"/>
     <project name="rdk/components/generic/WebconfigFramework" revision="rdk-next"/>
     <project name="rdk/components/generic/breakpad_wrapper" revision="rdk-next"/>
+    <project name="rdk/components/generic/cpuprocanalyzer" revision="rdk-next"/>
     <project name="rdk/components/generic/crashupload" revision="rdk-next"/>
     <project name="rdk/components/generic/dca" revision="rdk-next"/>
     <project name="rdk/components/generic/dcm" revision="rdk-next"/>
