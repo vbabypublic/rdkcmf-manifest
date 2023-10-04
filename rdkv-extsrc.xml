@@ -46,6 +46,7 @@
     <project name="rdk/components/generic/devicesettings" revision="rdk-next"/>
     <project name="rdk/components/generic/diagnostics" revision="rdk-next"/>
     <project name="rdk/components/generic/dtcp" revision="rdk-next"/>
+    <project name="rdk/components/generic/ermgr" revision="rdk-next"/>
     <project name="rdk/components/generic/gst-plugins-rdk" revision="rdk-next"/>
     <project name="rdk/components/generic/gst-plugins-rdk-aamp" revision="stable2"/>
     <project name="rdk/components/generic/gst_svp_ext" revision="rdk-next"/>
