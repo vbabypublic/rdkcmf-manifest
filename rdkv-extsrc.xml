@@ -159,6 +159,7 @@
     <project name="rdkcentral/rtRemote" remote="github" path="components/opensource/rtRemote" revision="release"/>
     <project name="rdkcentral/smartmon" remote="github" path="components/opensource/smartmon" revision="main"/>
     <project name="rdkcentral/tr69-datamodel" remote="github" path="components/generic/tr69/platform/devices" revision="main"/>
+    <project name="rdkcentral/tr69-datamodel" remote="github" path="rdk/components/generic/tr69hostif/tr69-datamodel" revision="main"/>
     <project name="rdkcentral/xdialserver" remote="github" path="components/opensource/xdialserver" revision="main"/>
     <project name="rdkv/tools/tdkv" revision="rdk-next"/>
 </manifest>
