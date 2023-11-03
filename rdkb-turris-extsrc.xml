@@ -64,7 +64,7 @@
     <project name="rdkb/components/opensource/ccsp/CcspPsm" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspSnmpPa" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspTr069Pa" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/CcspWifiAgent" revision="rdk-next"/>
+    <project name="rdkb/components/opensource/ccsp/CcspWifiAgent" revision="main"/>
     <project name="rdkb/components/opensource/ccsp/CcspXDNS" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CoreNetLib" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/DhcpManager" revision="rdk-next"/>
