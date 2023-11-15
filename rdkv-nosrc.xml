@@ -11,7 +11,7 @@
     <project name="components/generic/rdk-oe/meta-cmf-video" path="meta-cmf-video"/>
     <project name="components/opensource/patches/qtbase-5.1.1" path="meta-cmf-qt5/recipes-qt/qt5/qtbase-5.1.1"/>
     <project name="components/opensource/patches/qtwebsockets-0.9.0" path="meta-cmf-qt5/recipes-qt/qt5/qtwebsockets-5.1.1"/>
-    <project name="meta-rust/meta-rust" remote="github" path="meta-rust" revision="c654f5cb928bd4f4c7da7d74a8356fd2a94283f6" upstream="master"/>
+    <project name="meta-rust/meta-rust" remote="github" path="meta-rust" revision="1ed669c464a113cddba8222b419565273d3410f2" upstream="master"/>
     <project name="rdk/components/generic/rdk-oe/meta-cmf" path="meta-cmf"/>
     <project name="rdk/components/generic/rdk-oe/meta-cmf-raspberrypi" path="meta-cmf-raspberrypi"/>
     <project name="rdk/components/generic/rdk-oe/meta-rdk" path="meta-rdk"/>

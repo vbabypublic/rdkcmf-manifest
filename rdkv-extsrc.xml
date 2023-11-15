@@ -19,7 +19,7 @@
     <project name="components/opensource/waymetric"/>
     <project name="components/opensource/westeros"/>
     <project name="devices/intel-x86-pc/rdkri/westeros"/>
-    <project name="meta-rust/meta-rust" remote="github" path="meta-rust" revision="c654f5cb928bd4f4c7da7d74a8356fd2a94283f6" upstream="master"/>
+    <project name="meta-rust/meta-rust" remote="github" path="meta-rust" revision="1ed669c464a113cddba8222b419565273d3410f2" upstream="master"/>
     <project name="rdk/components/generic/WebconfigFramework"/>
     <project name="rdk/components/generic/aamp"/>
     <project name="rdk/components/generic/aampabr"/>
