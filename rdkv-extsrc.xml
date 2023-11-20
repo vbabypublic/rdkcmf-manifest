@@ -151,6 +151,7 @@
     <project name="rdk/devices/raspberrypi/mfrlibs" revision="rdk-next"/>
     <project name="rdk/devices/raspberrypi/tdk" path="rdkv/tools/tdkv/platform/raspberrypi" revision="rdk-next"/>
     <project name="rdk/devices/raspberrypi/webpa-client" revision="rdk-next"/>
+    <project name="rdkcentral/LISA" remote="github" path="components/opensource/LISA" revision="main"/>
     <project name="rdkcentral/RDKShell" remote="github" path="components/opensource/RDKShell"/>
     <project name="rdkcentral/control-vendor-rdk" remote="github" path="rdk/components/generic/control/cpc" revision="main"/>
     <project name="rdkcentral/rialto" remote="github" path="components/opensource/rialto"/>
