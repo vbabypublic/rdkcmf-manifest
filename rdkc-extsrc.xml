@@ -32,6 +32,9 @@
     <project name="rdk/devices/opensource/intel-x86-pc/emulator/sysint" path="rdk/components/opensource/sysint/device" revision="rdk-next"/>
     <project name="rdk/devices/opensource/raspberrypi/sysint" path="rdk/components/opensource/sysint/devicerpi" revision="rdk-next"/>
     <project name="rdk/devices/raspberrypi/devicesettings" revision="rdk-next"/>
+    <project name="rdkc/components/opensource/camera-apps" revision="rdk-next"/>
+    <project name="rdkc/components/opensource/camera-hal" revision="rdk-next"/>
+    <project name="rdkc/components/opensource/camera/ledmgr" revision="rdk-next"/>
     <project name="rdkc/components/opensource/configMgr" revision="rdk-next"/>
     <project name="rdkc/components/opensource/cvr" revision="rdk-next"/>
     <project name="rdkc/components/opensource/httpClients" revision="rdk-next"/>
@@ -39,6 +42,8 @@
     <project name="rdkc/components/opensource/plugins" revision="rdk-next"/>
     <project name="rdkc/components/opensource/pwstream" revision="rdk-next"/>
     <project name="rdkc/components/opensource/rms" revision="rdk-next"/>
+    <project name="rdkc/components/opensource/sensorhal" revision="rdk-next"/>
+    <project name="rdkc/components/opensource/streamerhal" revision="rdk-next"/>
     <project name="rdkc/components/opensource/thumbnail" revision="rdk-next"/>
     <project name="rdkc/devices/raspberrypi/mediastreamer" revision="rdk-next"/>
     <project name="rdkc/devices/raspberrypi/tdkc" path="rdkc/tools/tdkc/platform/raspberrypi" revision="rdk-next"/>
