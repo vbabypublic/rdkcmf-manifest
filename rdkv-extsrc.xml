@@ -13,12 +13,14 @@
     <project name="components/opensource/RDK_apps" revision="rdk-next"/>
     <project name="components/opensource/dac-sec"/>
     <project name="components/opensource/gdbus-client"/>
+    <project name="components/opensource/mabr-agent"/>
     <project name="components/opensource/patches/qtbase-5.1.1" path="meta-cmf-qt5/recipes-qt/qt5/qtbase-5.1.1" revision="rdk-next"/>
     <project name="components/opensource/patches/qtwebsockets-0.9.0" path="meta-cmf-qt5/recipes-qt/qt5/qtwebsockets-5.1.1" revision="rdk-next"/>
     <project name="components/opensource/rpcserver"/>
     <project name="components/opensource/v4l2test"/>
     <project name="components/opensource/wayland-egl-icegdl"/>
     <project name="components/opensource/waymetric"/>
+    <project name="components/opensource/websocketclient"/>
     <project name="components/opensource/westeros"/>
     <project name="devices/intel-x86-pc/rdkri/westeros" revision="rdk-next"/>
     <project name="meta-rust/meta-rust" remote="github" path="meta-rust" revision="1ed669c464a113cddba8222b419565273d3410f2" upstream="master"/>
