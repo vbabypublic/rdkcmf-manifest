@@ -45,7 +45,6 @@
     <project name="rdkb/components/generic/json-rpc" revision="rdk-next"/>
     <project name="rdkb/components/generic/mtu_modifier" revision="rdk-next"/>
     <project name="rdkb/components/generic/notify_comp" revision="rdk-next"/>
-    <project name="rdkb/components/generic/servicemanager" revision="rdk-next"/>
     <project name="rdkb/components/generic/sso" revision="rdk-next"/>
     <project name="rdkb/components/generic/startParodus" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspAdvSecurity" revision="rdk-next"/>
