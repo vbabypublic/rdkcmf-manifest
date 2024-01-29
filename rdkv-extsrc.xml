@@ -81,7 +81,6 @@
     <project name="rdk/components/generic/rdk_logger" revision="rdk-next"/>
     <project name="rdk/components/generic/rdkapps" revision="rdk-next"/>
     <project name="rdk/components/generic/rdkat" revision="rdk-next"/>
-    <project name="rdk/components/generic/rdkbrowser" revision="rdk-next"/>
     <project name="rdk/components/generic/rdkbrowser2" revision="rdk-next"/>
     <project name="rdk/components/generic/rdkmediaplayer" revision="rdk-next"/>
     <project name="rdk/components/generic/rdkssa" revision="rdk-next"/>
@@ -140,7 +139,6 @@
     <project name="rdk/components/opensource/tvsettings/stubs" revision="rdk-next"/>
     <project name="rdk/devices/intel-x86-pc/emulator/devicesettings" revision="rdk-next"/>
     <project name="rdk/devices/intel-x86-pc/emulator/iarmmgrs" revision="rdk-next"/>
-    <project name="rdk/devices/intel-x86-pc/emulator/rdkbrowser" path="rdk/components/generic/rdkbrowser/platform/rdkemulator" revision="rdk-next"/>
     <project name="rdk/devices/intel-x86-pc/rdkemulator/gst-plugins-rdk/playersinkbin" revision="rdk-next"/>
     <project name="rdk/devices/intel-x86-pc/rdkemulator/gst-plugins-rdk/qamtunersrc" revision="rdk-next"/>
     <project name="rdk/devices/intel-x86-pc/rdkemulator/mfrlibs" revision="rdk-next"/>
