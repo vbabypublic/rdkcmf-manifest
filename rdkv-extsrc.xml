@@ -74,7 +74,7 @@
     <project name="rdk/components/generic/rdk-oe/meta-rdk-video" path="meta-rdk-video" revision="rdk-next"/>
     <project name="rdk/components/generic/rdk-oe/meta-rdk-voice-sdk" path="meta-rdk-voice-sdk" revision="rdk-next"/>
     <project name="rdk/components/generic/rdk_logger" revision="rdk-next"/>
-    <project name="rdk/components/generic/rdkapps" path="rdk/components/generic/rdkbrowser/rdkapps" revision="rdk-next"/>
+    <project name="rdk/components/generic/rdkapps" revision="rdk-next"/>
     <project name="rdk/components/generic/rdkat" revision="rdk-next"/>
     <project name="rdk/components/generic/rdkbrowser" revision="rdk-next"/>
     <project name="rdk/components/generic/rdkbrowser2" revision="rdk-next"/>
