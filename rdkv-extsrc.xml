@@ -11,7 +11,6 @@
     <project name="components/generic/rdk-oe/meta-cmf-video" path="meta-cmf-video"/>
     <project name="components/opensource/OMI"/>
     <project name="components/opensource/RDK_apps"/>
-    <project name="components/opensource/dac-sec"/>
     <project name="components/opensource/gdbus-client"/>
     <project name="components/opensource/patches/qtbase-5.1.1" path="meta-cmf-qt5/recipes-qt/qt5/qtbase-5.1.1"/>
     <project name="components/opensource/patches/qtwebsockets-0.9.0" path="meta-cmf-qt5/recipes-qt/qt5/qtwebsockets-5.1.1"/>
@@ -151,7 +150,6 @@
     <project name="rdk/devices/raspberrypi/mfrlibs"/>
     <project name="rdk/devices/raspberrypi/tdk" path="rdkv/tools/tdkv/platform/raspberrypi"/>
     <project name="rdk/devices/raspberrypi/webpa-client"/>
-    <project name="rdkcentral/LISA" remote="github" path="components/opensource/LISA"/>
     <project name="rdkcentral/RDKShell" remote="github" path="components/opensource/RDKShell"/>
     <project name="rdkcentral/control-vendor-rdk" remote="github" path="rdk/components/generic/control/cpc"/>
     <project name="rdkcentral/rialto" remote="github" path="components/opensource/rialto"/>
