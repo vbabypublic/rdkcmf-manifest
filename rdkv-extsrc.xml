@@ -148,7 +148,10 @@
     <project name="rdk/devices/raspberrypi/mfrlibs"/>
     <project name="rdk/devices/raspberrypi/tdk" path="rdkv/tools/tdkv/platform/raspberrypi"/>
     <project name="rdk/devices/raspberrypi/webpa-client"/>
+<<<<<<< HEAD   (fe719a RDK6MAIN-203 : Manifest update)
     <project name="rdk/devices/raspberrypi/wifi"/>
+=======
+>>>>>>> CHANGE (fb64d7 Remove dac-sec and LISA from rdkv-extsrc manifest)
     <project name="rdkcentral/RDKShell" remote="github" path="components/opensource/RDKShell"/>
     <project name="rdkcentral/control-vendor-rdk" remote="github" path="rdk/components/generic/control/cpc"/>
     <project name="rdkcentral/rialto" remote="github" path="components/opensource/rialto"/>
