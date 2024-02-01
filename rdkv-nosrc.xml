@@ -5,7 +5,7 @@
     <remote name="github" fetch="https://github.com" review=""/>
     <remote name="yocto" fetch="http://git.yoctoproject.org/git" review=""/>
     <remote name="openembedded" fetch="https://git.openembedded.org" review=""/>
-    <default remote="cmf" revision="nightly/hackathon2024base" sync-j="2"/>
+    <default remote="cmf" revision="hackathon2024/Dreamwarriors" sync-j="2"/>
     <include name="oe-layers.xml"/>
     <project name="components/generic/rdk-oe/meta-cmf-qt5" path="meta-cmf-qt5"/>
     <project name="components/generic/rdk-oe/meta-cmf-video" path="meta-cmf-video"/>
