@@ -29,6 +29,7 @@
     <project name="rdk/components/generic/rdk-oe/meta-rdk" path="meta-rdk"/>
     <project name="rdk/components/generic/rdk-oe/meta-rdk-broadband" path="meta-rdk-broadband"/>
     <project name="rdk/components/generic/rdk-oe/meta-rdk-ext" path="meta-rdk-ext"/>
+    <project name="yoedistro/meta-elm-binary" remote="github" path="meta-elm-binary" revision="e57ece1a351c39c480152266331e60d8f1ee1978"/>
     <project name="rdk/components/generic/rdk_logger"/>
     <project name="rdk/components/generic/rdkssa"/>
     <project name="rdk/components/generic/rdm"/>
