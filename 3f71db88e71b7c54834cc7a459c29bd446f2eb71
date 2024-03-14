@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6e60d8bf_010b5fd7",
+        "filename": "rdkb-extsrc.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1003114
+      },
+      "writtenOn": "2024-03-14T17:27:38Z",
+      "side": 1,
+      "message": "can you share access to this project",
+      "revId": "3f71db88e71b7c54834cc7a459c29bd446f2eb71",
+      "serverId": "f53e107a-f6b2-4b25-8f39-b455c25fa705"
+    }
+  ]
+}
