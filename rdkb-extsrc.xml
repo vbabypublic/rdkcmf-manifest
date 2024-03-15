@@ -6,6 +6,7 @@
     <remote name="yocto" fetch="http://git.yoctoproject.org/git" review=""/>
     <remote name="openembedded" fetch="https://git.openembedded.org" review=""/>
     <default remote="cmf" revision="hackathon2024/RDKFanatics" sync-j="2"/>
+    <project name="meta-homeassistant/meta-homeassistant" remote="github" path="meta-homeassistant" revision="kirkstone"/>
     <include name="oe-layers.xml"/>
     <project name="components/opensource/OMI"/>
     <project name="components/opensource/gdbus-client"/>
