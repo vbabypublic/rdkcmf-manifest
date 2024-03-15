@@ -18,6 +18,234 @@
       "message": "* The following parts of the patch file show matches in Protex:\n* meta/recipes-devtools/gcc/gcc-target.inc\n* meta/recipes-core/glibc/glibc-package.inc\n* meta/recipes-devtools/gcc/gcc-cross.inc\n* meta/recipes-devtools/gcc/gcc-cross-canadian.inc\n",
       "revId": "b050e54762e0b747015fe3709e5a2d279205a36d",
       "serverId": "f53e107a-f6b2-4b25-8f39-b455c25fa705"
+    },
+    {
+      "robotId": "jenkins_robot",
+      "robotRunId": "1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "ef495a7b_3fc8088f",
+        "filename": "Rpi5/openembedded-core.patch",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000501
+      },
+      "writtenOn": "2024-03-15T17:23:18Z",
+      "side": 1,
+      "message": "* The following parts of the patch file show matches in Protex:\n* Rpi5/openembedded-core.patch/meta/recipes-core/glibc/ldconfig-native-2.12.1/ldconfig.patch",
+      "revId": "b050e54762e0b747015fe3709e5a2d279205a36d",
+      "serverId": "f53e107a-f6b2-4b25-8f39-b455c25fa705"
+    },
+    {
+      "robotId": "jenkins_robot",
+      "robotRunId": "1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "f83579a6_89f8235e",
+        "filename": "Rpi5/openembedded-core.patch",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000501
+      },
+      "writtenOn": "2024-03-15T17:23:18Z",
+      "side": 1,
+      "message": "* The following parts of the patch file show matches in Protex:\n* Rpi5/openembedded-core.patch/meta/recipes-core/glibc/glibc/0003-nativesdk-glibc-Look-for-host-system-ld.so.cache-as-.patch",
+      "revId": "b050e54762e0b747015fe3709e5a2d279205a36d",
+      "serverId": "f53e107a-f6b2-4b25-8f39-b455c25fa705"
+    },
+    {
+      "robotId": "jenkins_robot",
+      "robotRunId": "1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "c1c3835c_ad4fdc77",
+        "filename": "Rpi5/openembedded-core.patch",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000501
+      },
+      "writtenOn": "2024-03-15T17:23:18Z",
+      "side": 1,
+      "message": "* The following parts of the patch file show matches in Protex:\n* Rpi5/openembedded-core.patch/meta/recipes-core/glibc/glibc/0006-nativesdk-glibc-Allow-64-bit-atomics-for-x86.patch",
+      "revId": "b050e54762e0b747015fe3709e5a2d279205a36d",
+      "serverId": "f53e107a-f6b2-4b25-8f39-b455c25fa705"
+    },
+    {
+      "robotId": "jenkins_robot",
+      "robotRunId": "1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "fa0b96d7_abc2531c",
+        "filename": "Rpi5/openembedded-core.patch",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000501
+      },
+      "writtenOn": "2024-03-15T17:23:18Z",
+      "side": 1,
+      "message": "* The following parts of the patch file show matches in Protex:\n* Rpi5/openembedded-core.patch/meta/recipes-core/glibc/glibc/0005-nativesdk-glibc-Raise-the-size-of-arrays-containing-.patch",
+      "revId": "b050e54762e0b747015fe3709e5a2d279205a36d",
+      "serverId": "f53e107a-f6b2-4b25-8f39-b455c25fa705"
+    },
+    {
+      "robotId": "jenkins_robot",
+      "robotRunId": "1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "649d0923_b76951c1",
+        "filename": "Rpi5/openembedded-core.patch",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000501
+      },
+      "writtenOn": "2024-03-15T17:23:18Z",
+      "side": 1,
+      "message": "* The following parts of the patch file show matches in Protex:\n* Rpi5/openembedded-core.patch/meta/recipes-core/glibc/glibc/0002-localedef-fix-ups-hardlink-to-make-it-compile.patch",
+      "revId": "b050e54762e0b747015fe3709e5a2d279205a36d",
+      "serverId": "f53e107a-f6b2-4b25-8f39-b455c25fa705"
+    },
+    {
+      "robotId": "jenkins_robot",
+      "robotRunId": "1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "0bf60ca1_d6957136",
+        "filename": "Rpi5/openembedded-core.patch",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000501
+      },
+      "writtenOn": "2024-03-15T17:23:18Z",
+      "side": 1,
+      "message": "* The following parts of the patch file show matches in Protex:\n* Rpi5/openembedded-core.patch/meta/recipes-core/images/core-image-minimal.bb",
+      "revId": "b050e54762e0b747015fe3709e5a2d279205a36d",
+      "serverId": "f53e107a-f6b2-4b25-8f39-b455c25fa705"
+    },
+    {
+      "robotId": "jenkins_robot",
+      "robotRunId": "1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "5a8866db_e1c1d3df",
+        "filename": "Rpi5/openembedded-core.patch",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000501
+      },
+      "writtenOn": "2024-03-15T17:23:18Z",
+      "side": 1,
+      "message": "* The following parts of the patch file show matches in Protex:\n* Rpi5/openembedded-core.patch/meta/recipes-core/glibc/ldconfig-native_2.12.1.bb",
+      "revId": "b050e54762e0b747015fe3709e5a2d279205a36d",
+      "serverId": "f53e107a-f6b2-4b25-8f39-b455c25fa705"
+    },
+    {
+      "robotId": "jenkins_robot",
+      "robotRunId": "1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "5f7c87ac_d6310909",
+        "filename": "Rpi5/openembedded-core.patch",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000501
+      },
+      "writtenOn": "2024-03-15T17:23:18Z",
+      "side": 1,
+      "message": "* The following parts of the patch file show matches in Protex:\n* Rpi5/openembedded-core.patch/meta/recipes-core/glibc/glibc/0007-nativesdk-glibc-Make-relocatable-install-for-locales.patch",
+      "revId": "b050e54762e0b747015fe3709e5a2d279205a36d",
+      "serverId": "f53e107a-f6b2-4b25-8f39-b455c25fa705"
+    },
+    {
+      "robotId": "jenkins_robot",
+      "robotRunId": "1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "d75d5d42_7b26c920",
+        "filename": "Rpi5/openembedded-core.patch",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000501
+      },
+      "writtenOn": "2024-03-15T17:23:18Z",
+      "side": 1,
+      "message": "* The following parts of the patch file show matches in Protex:\n* Rpi5/openembedded-core.patch/meta/recipes-core/images/core-image-base.bb",
+      "revId": "b050e54762e0b747015fe3709e5a2d279205a36d",
+      "serverId": "f53e107a-f6b2-4b25-8f39-b455c25fa705"
+    },
+    {
+      "robotId": "jenkins_robot",
+      "robotRunId": "1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "db4094e3_dc073509",
+        "filename": "Rpi5/openembedded-core.patch",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000501
+      },
+      "writtenOn": "2024-03-15T17:23:18Z",
+      "side": 1,
+      "message": "* The following parts of the patch file show matches in Protex:\n* Rpi5/openembedded-core.patch/meta/recipes-bsp/u-boot/libubootenv_0.3.1.bb",
+      "revId": "b050e54762e0b747015fe3709e5a2d279205a36d",
+      "serverId": "f53e107a-f6b2-4b25-8f39-b455c25fa705"
+    },
+    {
+      "robotId": "jenkins_robot",
+      "robotRunId": "1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "455350b9_debf0226",
+        "filename": "Rpi5/openembedded-core.patch",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000501
+      },
+      "writtenOn": "2024-03-15T17:23:18Z",
+      "side": 1,
+      "message": "* The following parts of the patch file show matches in Protex:\n* Rpi5/openembedded-core.patch/meta/recipes-core/glibc/glibc/0001-localedef-Add-hardlink-resolver-from-util-linux.patch",
+      "revId": "b050e54762e0b747015fe3709e5a2d279205a36d",
+      "serverId": "f53e107a-f6b2-4b25-8f39-b455c25fa705"
+    },
+    {
+      "robotId": "jenkins_robot",
+      "robotRunId": "1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "e166479a_6dfd84ca",
+        "filename": "Rpi5/openembedded-core.patch",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000501
+      },
+      "writtenOn": "2024-03-15T17:23:18Z",
+      "side": 1,
+      "message": "* The following parts of the patch file show matches in Protex:\n* Rpi5/openembedded-core.patch/meta/recipes-core/glibc/glibc/0004-nativesdk-glibc-Fix-buffer-overrun-with-a-relocated-.patch",
+      "revId": "b050e54762e0b747015fe3709e5a2d279205a36d",
+      "serverId": "f53e107a-f6b2-4b25-8f39-b455c25fa705"
     }
   ]
 }
