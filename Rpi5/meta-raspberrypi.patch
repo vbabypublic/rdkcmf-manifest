@@ -1,0 +1,58 @@
+diff --git a/conf/machine/include/rpi-base.inc b/conf/machine/include/rpi-base.inc
+index cd6d0b0..b3b7d40 100644
+--- a/conf/machine/include/rpi-base.inc
++++ b/conf/machine/include/rpi-base.inc
+@@ -38,6 +38,7 @@ RPI_KERNEL_DEVICETREE_OVERLAYS ?= " \
+     overlays/rpi-poe.dtbo \
+     overlays/vc4-kms-v3d.dtbo \
+     overlays/vc4-fkms-v3d.dtbo \
++    overlays/vc4-kms-v3d-pi5.dtbo \
+     overlays/w1-gpio-pullup.dtbo \
+     overlays/w1-gpio.dtbo \
+     overlays/gpio-ir.dtbo \
+@@ -54,6 +55,7 @@ RPI_KERNEL_DEVICETREE ?= " \
+     bcm2711-rpi-4-b.dtb \
+     bcm2708-rpi-cm.dtb \
+     bcm2710-rpi-cm3.dtb \
++    bcm2712-rpi-5-b.dtb \
+     "
+ 
+ KERNEL_DEVICETREE ?= " \
+diff --git a/conf/machine/include/rpi-default-versions.inc b/conf/machine/include/rpi-default-versions.inc
+index e57c702..da1630a 100644
+--- a/conf/machine/include/rpi-default-versions.inc
++++ b/conf/machine/include/rpi-default-versions.inc
+@@ -1,3 +1,3 @@
+ # RaspberryPi BSP default versions
+ 
+-PREFERRED_VERSION_linux-raspberrypi ??= "5.4.%"
++PREFERRED_VERSION_linux-raspberrypi ??= "6.1.%"
+diff --git a/recipes-bsp/common/raspberrypi-firmware.inc b/recipes-bsp/common/raspberrypi-firmware.inc
+index 891bd1a..adb969b 100644
+--- a/recipes-bsp/common/raspberrypi-firmware.inc
++++ b/recipes-bsp/common/raspberrypi-firmware.inc
+@@ -1,9 +1,9 @@
+-RPIFW_DATE ?= "20210527"
+-SRCREV ?= "1eb8921ae7158249894f89e8bb6c4bfb04ec7377"
++RPIFW_DATE ?= "20230929"
++SRCREV ?= "7e9c2063fc15274fbc4dab1ca614f9228834d881"
+ RPIFW_SRC_URI ?= "https://github.com/raspberrypi/firmware/archive/${SRCREV}.tar.gz;downloadfilename=raspberrypi-firmware-${SRCREV}.tar.gz"
+ RPIFW_S ?= "${WORKDIR}/firmware-${SRCREV}"
+ 
+ SRC_URI = "${RPIFW_SRC_URI}"
+-SRC_URI[sha256sum] = "32fb5cc72703247622839c3cb4df2f369f91d2185770df867ac9758283bf5380"
++SRC_URI[sha256sum] = "f3442fb80966faf1e28a32f9d9b91acb4b87c6ff33f0ced4179ec6ccbfa92c65"
+ 
+ PV = "${RPIFW_DATE}"
+diff --git a/recipes-kernel/linux/linux-raspberrypi.inc b/recipes-kernel/linux/linux-raspberrypi.inc
+index 3219a23..a54b78c 100644
+--- a/recipes-kernel/linux/linux-raspberrypi.inc
++++ b/recipes-kernel/linux/linux-raspberrypi.inc
+@@ -22,6 +22,7 @@ KBUILD_DEFCONFIG_raspberrypi3 ?= "bcm2709_defconfig"
+ KBUILD_DEFCONFIG_raspberrypi3-64 ?= "bcmrpi3_defconfig"
+ KBUILD_DEFCONFIG_raspberrypi4 ?= "bcm2711_defconfig"
+ KBUILD_DEFCONFIG_raspberrypi4-64 ?= "bcm2711_defconfig"
++KBUILD_DEFCONFIG_raspberrypi5 ?= "bcm2712_defconfig"
+ 
+ LINUX_VERSION_EXTENSION ?= ""
+ 
