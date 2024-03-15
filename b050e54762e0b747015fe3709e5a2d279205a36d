@@ -1,0 +1,23 @@
+{
+  "comments": [
+    {
+      "robotId": "jenkins_robot",
+      "robotRunId": "1",
+      "fixSuggestions": [],
+      "key": {
+        "uuid": "5b0b8ef0_010a5a0a",
+        "filename": "Rpi5/openembedded-core.patch",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000501
+      },
+      "writtenOn": "2024-03-15T17:23:17Z",
+      "side": 1,
+      "message": "* The following parts of the patch file show matches in Protex:\n* meta/recipes-devtools/gcc/gcc-target.inc\n* meta/recipes-core/glibc/glibc-package.inc\n* meta/recipes-devtools/gcc/gcc-cross.inc\n* meta/recipes-devtools/gcc/gcc-cross-canadian.inc\n",
+      "revId": "b050e54762e0b747015fe3709e5a2d279205a36d",
+      "serverId": "f53e107a-f6b2-4b25-8f39-b455c25fa705"
+    }
+  ]
+}
