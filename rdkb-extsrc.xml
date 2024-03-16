@@ -25,7 +25,7 @@
     <project name="rdk/components/generic/rdk-oe/meta-cmf" path="meta-cmf"/>
     <project name="rdk/components/generic/rdk-oe/meta-cmf-broadband" path="meta-cmf-broadband"/>
     <project name="rdk/components/generic/rdk-oe/meta-cmf-mesh" path="meta-cmf-mesh"/>
-    <project name="rdk/components/generic/rdk-oe/meta-cmf-raspberrypi" path="meta-cmf-raspberrypi"/>
+    <project name="hackathon2024-BananaPi/meta-BananaPi" remote="github" path="meta-BananaPi" revision="hackathon2024/BPICRAFTERS"/>
     <project name="rdk/components/generic/rdk-oe/meta-rdk" path="meta-rdk"/>
     <project name="rdk/components/generic/rdk-oe/meta-rdk-broadband" path="meta-rdk-broadband"/>
     <project name="rdk/components/generic/rdk-oe/meta-rdk-ext" path="meta-rdk-ext"/>
@@ -39,7 +39,7 @@
     <project name="rdk/components/generic/telemetry"/>
     <project name="rdk/components/generic/xupnp"/>
     <project name="rdk/components/opensource/ipoe_health_check"/>
-    <project name="rdk/components/opensource/oe/meta-raspberrypi" path="meta-raspberrypi"/>
+    <project name="hackathon2024-BananaPi/meta-mediatek" remote="github" path="meta-mediatek" revision="hackathon2024/BPICRAFTERS"/>
     <project name="rdk/components/opensource/oe/meta-rtlwifi" path="meta-rtlwifi" revision="rdk/morty"/>
     <project name="rdk/devices/raspberrypi/webpa-client"/>
     <project name="rdkb/components/generic/CcspLogAgent"/>
