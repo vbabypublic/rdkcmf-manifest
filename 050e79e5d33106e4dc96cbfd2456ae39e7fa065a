@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1efe6914_750e3eff",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003114
+      },
+      "writtenOn": "2024-03-29T03:25:44Z",
+      "side": 1,
+      "message": "\u003cproject name\u003d\"nlrangaiah1/meta-filogic\" remote\u003d\"github\" path\u003d\"meta-filogic\" revision\u003d\"e862b2cf197af418af0487b53e79475ba32c3aa5\"/\u003e\n\nupdate the revision",
+      "revId": "050e79e5d33106e4dc96cbfd2456ae39e7fa065a",
+      "serverId": "f53e107a-f6b2-4b25-8f39-b455c25fa705"
+    }
+  ]
+}
