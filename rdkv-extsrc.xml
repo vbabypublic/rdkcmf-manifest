@@ -79,7 +79,6 @@
     <project name="rdk/components/generic/rdkmediaplayer" revision="rdk-next"/>
     <project name="rdk/components/generic/rdkssa" revision="rdk-next"/>
     <project name="rdk/components/generic/rdkversion" revision="rdk-next"/>
-    <project name="rdk/components/generic/rdkx_logger" revision="rdk-next"/>
     <project name="rdk/components/generic/rdm" revision="rdk-next"/>
     <project name="rdk/components/generic/rfc" revision="rdk-next"/>
     <project name="rdk/components/generic/rmf_tools/generate_si_cache" revision="rdk-next"/>
@@ -109,20 +108,8 @@
     <project name="rdk/components/generic/trm" revision="rdk-next"/>
     <project name="rdk/components/generic/ttsengine" revision="rdk-next"/>
     <project name="rdk/components/generic/wifi" revision="rdk-next"/>
-    <project name="rdk/components/generic/xr-fdc" revision="rdk-next"/>
-    <project name="rdk/components/generic/xr-speech-router" revision="rdk-next"/>
-    <project name="rdk/components/generic/xr-speech-vrex" revision="rdk-next"/>
-    <project name="rdk/components/generic/xr-timer" revision="rdk-next"/>
-    <project name="rdk/components/generic/xr-timestamp" revision="rdk-next"/>
     <project name="rdk/components/generic/xr-voice-sdk" revision="rdk-next"/>
-    <project name="rdk/components/generic/xr_atomic" revision="rdk-next"/>
-    <project name="rdk/components/generic/xr_mq" revision="rdk-next"/>
-    <project name="rdk/components/generic/xraudio" revision="rdk-next"/>
-    <project name="rdk/components/generic/xraudio-adpcm" revision="rdk-next"/>
     <project name="rdk/components/generic/xraudio-hal_ctrlm" revision="rdk-next"/>
-    <project name="rdk/components/generic/xraudio-opus" revision="rdk-next"/>
-    <project name="rdk/components/generic/xraudio-utils" revision="rdk-next"/>
-    <project name="rdk/components/generic/xrpSMEngine" revision="rdk-next"/>
     <project name="rdk/components/generic/xupnp" revision="rdk-next"/>
     <project name="rdk/components/opensource/gstreamer-direct-platform" revision="rdk-next"/>
     <project name="rdk/components/opensource/oe/meta-qt5" path="meta-qt5" revision="rdk/morty"/>
