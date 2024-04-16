@@ -137,7 +137,7 @@
     <project name="rdkcentral/RDKShell" remote="github" path="components/opensource/RDKShell"/>
     <project name="rdkcentral/control-vendor-rdk" remote="github" path="rdk/components/generic/control/cpc" revision="main"/>
     <project name="rdkcentral/rdk-halif-deepsleep_manager" remote="github" path="rdk/components/generic/iarmmgrsheaders/deepsleepmgrheader" revision="cc3e71f4113ad66b2bee9d5d8276e668c471cbbd"/>
-    <project name="rdkcentral/rdk-halif-hdmi_cec" remote="github" path="rdk/components/generic/iarmmgrsheaders/hdmicecheader" revision="77ee8c1053f0b253cacd19343f439204775a69e7"/>
+    <project name="rdkcentral/rdk-halif-hdmi_cec" remote="github" path="rdk/components/generic/hdmicecheader/hdmicecheader" revision="77ee8c1053f0b253cacd19343f439204775a69e7"/>
     <project name="rdkcentral/rdk-halif-power_manager" remote="github" path="rdk/components/generic/iarmmgrsheaders/pwrmgrheader" revision="960271decf177f86ed11e41071cdd69213278168"/>
     <project name="rdkcentral/rialto" remote="github" path="components/opensource/rialto"/>
     <project name="rdkcentral/rialto-gstreamer" remote="github" path="components/opensource/rialto-gstreamer"/>
