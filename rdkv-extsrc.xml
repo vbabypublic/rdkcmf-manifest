@@ -144,8 +144,8 @@
     <project name="rdkcentral/rialto-ocdm" remote="github" path="components/opensource/rialto-ocdm"/>
     <project name="rdkcentral/rtRemote" remote="github" path="components/opensource/rtRemote" revision="release"/>
     <project name="rdkcentral/smartmon" remote="github" path="components/opensource/smartmon" revision="main"/>
-    <project name="rdkcentral/tr69-datamodel" remote="github" path="components/generic/tr69/platform/devices" revision="v1.0.2" upstream="main"/>
-    <project name="rdkcentral/tr69-datamodel" remote="github" path="rdk/components/generic/tr69hostif/tr69-datamodel" revision="v1.0.2" upstream="main"/>
+    <project name="rdkcentral/tr69-datamodel" remote="github" path="components/generic/tr69/platform/devices" revision="3b02b0e59c9036d55c3b51e58fb9e7e844b92f9b" upstream="main"/>
+    <project name="rdkcentral/tr69-datamodel" remote="github" path="rdk/components/generic/tr69hostif/tr69-datamodel" revision="3b02b0e59c9036d55c3b51e58fb9e7e844b92f9b" upstream="main"/>
     <project name="rdkcentral/xdialserver" remote="github" path="components/opensource/xdialserver" revision="main"/>
     <project name="rdkv/tools/tdkv" revision="rdk-next"/>
 </manifest>
