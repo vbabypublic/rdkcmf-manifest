@@ -87,7 +87,6 @@
     <project name="rdkb/components/opensource/ccsp/RdkPppManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/RdkTelcoVoiceManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/RdkVlanBridgingManager" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/RdkWanManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/RdkXdslManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/TestAndDiagnostic" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/Utopia" revision="rdk-next"/>
