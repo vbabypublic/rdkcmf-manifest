@@ -79,14 +79,10 @@
     <project name="rdkb/components/opensource/ccsp/PowerManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/RdkCellularManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/RdkCellularManager-MM" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/RdkGponManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/RdkInterDeviceManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/RdkLedManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/RdkPlatformManager" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/RdkPppManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/RdkTelcoVoiceManager" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/RdkVlanBridgingManager" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/RdkXdslManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/TestAndDiagnostic" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/Utopia" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/Xconf" revision="rdk-next"/>
