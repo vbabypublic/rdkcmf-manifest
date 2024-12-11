@@ -23,8 +23,6 @@
     <project name="meta-lts-mixins" remote="yocto" revision="1a4a2bb94f115ba240adbe53280f8ef71f5739d0" upstream="kirkstone/rust-1.70"/>
     <project name="rdk/components/generic/WebconfigFramework" revision="rdk-next"/>
     <project name="rdk/components/generic/aamp" revision="stable2"/>
-    <project name="rdk/components/generic/aampabr" revision="stable2"/>
-    <project name="rdk/components/generic/aampmetrics" revision="stable2"/>
     <project name="rdk/components/generic/appmanager" revision="rdk-next"/>
     <project name="rdk/components/generic/audiocapturemgr" revision="rdk-next"/>
     <project name="rdk/components/generic/audioserver" revision="rdk-next"/>
@@ -47,7 +45,6 @@
     <project name="rdk/components/generic/dtcp" revision="rdk-next"/>
     <project name="rdk/components/generic/ermgr" revision="rdk-next"/>
     <project name="rdk/components/generic/gst-plugins-rdk" revision="rdk-next"/>
-    <project name="rdk/components/generic/gst-plugins-rdk-aamp" revision="stable2"/>
     <project name="rdk/components/generic/gst_svp_ext" revision="rdk-next"/>
     <project name="rdk/components/generic/hdmicec" path="rdk/components/generic/hdmicecheader" revision="rdk-next"/>
     <project name="rdk/components/generic/hdmicec" revision="rdk-next"/>
