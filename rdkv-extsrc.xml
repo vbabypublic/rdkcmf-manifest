@@ -132,5 +132,19 @@
     <project name="rdk/devices/raspberrypi/mfrlibs" revision="rdk-next"/>
     <project name="rdk/devices/raspberrypi/tdk" path="rdkv/tools/tdkv/platform/raspberrypi" revision="rdk-next"/>
     <project name="rdk/devices/raspberrypi/webpa-client" revision="rdk-next"/>
+    <project name="rdkcentral/LISA" remote="github" path="components/opensource/LISA" revision="main"/>
+    <project name="rdkcentral/RDKShell" remote="github" path="components/opensource/RDKShell"/>
+    <project name="rdkcentral/control-vendor-rdk" remote="github" path="rdk/components/generic/control/cpc" revision="main"/>
+    <project name="rdkcentral/rdk-halif-deepsleep_manager" remote="github" path="rdk/components/generic/iarmmgrsheaders/deepsleepmgrheader" revision="cc3e71f4113ad66b2bee9d5d8276e668c471cbbd" upstream="main"/>
+    <project name="rdkcentral/rdk-halif-hdmi_cec" remote="github" path="rdk/components/generic/hdmicecheader/hdmicecheader" revision="77ee8c1053f0b253cacd19343f439204775a69e7" upstream="main"/>
+    <project name="rdkcentral/rdk-halif-power_manager" remote="github" path="rdk/components/generic/iarmmgrsheaders/pwrmgrheader" revision="960271decf177f86ed11e41071cdd69213278168" upstream="main"/>
+    <project name="rdkcentral/rialto" remote="github" path="components/opensource/rialto"/>
+    <project name="rdkcentral/rialto-gstreamer" remote="github" path="components/opensource/rialto-gstreamer"/>
+    <project name="rdkcentral/rialto-ocdm" remote="github" path="components/opensource/rialto-ocdm"/>
+    <project name="rdkcentral/rtRemote" remote="github" path="components/opensource/rtRemote" revision="release"/>
+    <project name="rdkcentral/smartmon" remote="github" path="components/opensource/smartmon" revision="main"/>
+    <project name="rdkcentral/tr69-datamodel" remote="github" path="components/generic/tr69/platform/devices" revision="refs/tags/v1.0.3" upstream="main"/>
+    <project name="rdkcentral/tr69-datamodel" remote="github" path="rdk/components/generic/tr69hostif/tr69-datamodel" revision="refs/tags/v1.0.3" upstream="main"/>
+    <project name="rdkcentral/xdialserver" remote="github" path="components/opensource/xdialserver" revision="main"/>
     <project name="rdkv/tools/tdkv" revision="rdk-next"/>
 </manifest>
