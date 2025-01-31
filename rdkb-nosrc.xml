@@ -5,7 +5,7 @@
     <remote name="github" fetch="https://github.com" review=""/>
     <remote name="yocto" fetch="http://git.yoctoproject.org/git" review=""/>
     <remote name="openembedded" fetch="https://git.openembedded.org" review=""/>
-    <default remote="cmf" revision="rdkb-2024q4-kirkstone" sync-j="2"/>
+    <default remote="cmf" revision="hackathon2025/OneManArmy" sync-j="2"/>
     <include name="oe-layers.xml"/>
     <project name="plume-design/meta-rdk-opensync" remote="github" path="meta-rdk-opensync" revision="osync_4.4.0"/>
     <project name="rdk/components/generic/rdk-oe/meta-cmf" path="meta-cmf"/>
