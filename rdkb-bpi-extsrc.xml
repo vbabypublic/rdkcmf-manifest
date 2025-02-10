@@ -36,7 +36,5 @@
     <project name="rdk/components/generic/telemetry" revision="rdk-next"/>
     <project name="rdk/components/generic/xupnp" revision="rdk-next"/>
     <project name="rdk/devices/raspberrypi/webpa-client" revision="rdk-next"/>
-    <project name="rdkcentral/bananapi-sysint" remote="github" path="rdkb/components/opensource/ccsp/sysint/devicebpi" revision="develop"/>
-    <project name="rdkcentral/meta-cmf-bananapi" remote="github" path="meta-cmf-bananapi" revision="develop"/>
     <project name="rdkcentral/rdkb-halif-platform" remote="github" path="rdkb/components/opensource/ccsp/rdkb-halif-platform" revision="main"/>
 </manifest>
