@@ -5,7 +5,7 @@
     <remote name="github" fetch="https://github.com" review=""/>
     <remote name="yocto" fetch="http://git.yoctoproject.org/git" review=""/>
     <remote name="openembedded" fetch="https://git.openembedded.org" review=""/>
-    <default remote="cmf" revision="nightly/20250228-kirkstone" sync-j="2"/>
+    <default remote="cmf" revision="rdkv-test-release" sync-j="2"/>
     <include name="oe-layers.xml"/>
     <project name="components/generic/rdk-oe/meta-cmf-video" path="meta-cmf-video"/>
     <project name="components/opensource/OMI"/>
