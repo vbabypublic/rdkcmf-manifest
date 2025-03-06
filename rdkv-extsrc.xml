@@ -7,7 +7,9 @@
     <remote name="openembedded" fetch="https://git.openembedded.org" review=""/>
     <default remote="cmf" revision="master" sync-j="2"/>
     <include name="oe-layers.xml"/>
+    <project name="components/generic/gst-plugins-rdk-subtec"/>
     <project name="components/generic/rdk-oe/meta-cmf-video" path="meta-cmf-video" revision="rdk-next"/>
+    <project name="components/generic/subtec-app"/>
     <project name="components/opensource/OMI"/>
     <project name="components/opensource/RDK_apps" revision="rdk-next"/>
     <project name="components/opensource/dac-sec"/>
