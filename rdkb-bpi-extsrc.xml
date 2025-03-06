@@ -6,7 +6,7 @@
     <remote name="yocto" fetch="http://git.yoctoproject.org/git" review=""/>
     <remote name="openembedded" fetch="https://git.openembedded.org" review=""/>
     <remote name="mediatek" fetch="https://git01.mediatek.com" review=""/>
-    <default remote="cmf" revision="nightly/20250303-kirkstone" sync-j="2"/>
+    <default remote="cmf" revision="rdkb-2025q1-kirkstone" sync-j="2"/>
     <include name="oe-layers.xml"/>
     <project name="components/opensource/OMI"/>
     <project name="components/opensource/gdbus-client"/>
