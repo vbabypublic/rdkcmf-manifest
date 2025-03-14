@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b8a3eb6d_67c57415",
+        "filename": "rdkb-riscv-extsrc.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1003114
+      },
+      "writtenOn": "2025-03-14T23:39:12Z",
+      "side": 1,
+      "message": "pls upload code to https://github.com/rdkhackathon2025/meta-cmf-starfive and https://github.com/rdkhackathon2025/meta-starfive",
+      "revId": "98d649cce0f1b05892058526d7c15e49d81e47be",
+      "serverId": "f53e107a-f6b2-4b25-8f39-b455c25fa705"
+    }
+  ]
+}
