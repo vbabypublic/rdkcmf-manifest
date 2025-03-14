@@ -5,45 +5,45 @@
     <remote name="github" fetch="https://github.com" review=""/>
     <remote name="yocto" fetch="http://git.yoctoproject.org/git" review=""/>
     <remote name="openembedded" fetch="https://git.openembedded.org" review=""/>
-    <default remote="cmf" revision="master" sync-j="2"/>
+    <default remote="cmf" revision="nightly/20250314-dunfell" sync-j="2"/>
     <include name="oe-layers.xml"/>
-    <project name="components/generic/rdk-oe/meta-cmf-camera" path="meta-cmf-camera" revision="rdk-next"/>
-    <project name="components/generic/rdk-oe/meta-cmf-video" path="meta-cmf-video" revision="rdk-next"/>
-    <project name="components/generic/rdk-oe/meta-rdk-camera" path="meta-rdk-camera" revision="rdk-next"/>
-    <project name="rdk/components/generic/breakpad_wrapper" revision="rdk-next"/>
-    <project name="rdk/components/generic/crashupload" revision="rdk-next"/>
-    <project name="rdk/components/generic/iarmbus" revision="rdk-next"/>
-    <project name="rdk/components/generic/libSyscallWrapper" revision="rdk-next"/>
-    <project name="rdk/components/generic/libunpriv" revision="rdk-next"/>
-    <project name="rdk/components/generic/rdk-oe/meta-cmf" path="meta-cmf" revision="rdk-next"/>
-    <project name="rdk/components/generic/rdk-oe/meta-cmf-raspberrypi" path="meta-cmf-raspberrypi" revision="rdk-next"/>
-    <project name="rdk/components/generic/rdk-oe/meta-rdk" path="meta-rdk" revision="rdk-next"/>
-    <project name="rdk/components/generic/rdk-oe/meta-rdk-ext" path="meta-rdk-ext" revision="rdk-next"/>
-    <project name="rdk/components/generic/rdk-oe/meta-rdk-video" path="meta-rdk-video" revision="rdk-next"/>
-    <project name="rdk/components/generic/rdk_logger" revision="rdk-next"/>
-    <project name="rdk/components/generic/sys_mon_tools/rdklogctrl" revision="rdk-next"/>
-    <project name="rdk/components/generic/syslog_helper" revision="rdk-next"/>
-    <project name="rdk/components/generic/telemetry" revision="rdk-next"/>
-    <project name="rdk/components/opensource/oe/meta-raspberrypi" path="meta-raspberrypi" revision="dunfell"/>
+    <project name="components/generic/rdk-oe/meta-cmf-camera" path="meta-cmf-camera"/>
+    <project name="components/generic/rdk-oe/meta-cmf-video" path="meta-cmf-video"/>
+    <project name="components/generic/rdk-oe/meta-rdk-camera" path="meta-rdk-camera"/>
+    <project name="rdk/components/generic/breakpad_wrapper"/>
+    <project name="rdk/components/generic/crashupload"/>
+    <project name="rdk/components/generic/iarmbus"/>
+    <project name="rdk/components/generic/libSyscallWrapper"/>
+    <project name="rdk/components/generic/libunpriv"/>
+    <project name="rdk/components/generic/rdk-oe/meta-cmf" path="meta-cmf"/>
+    <project name="rdk/components/generic/rdk-oe/meta-cmf-raspberrypi" path="meta-cmf-raspberrypi"/>
+    <project name="rdk/components/generic/rdk-oe/meta-rdk" path="meta-rdk"/>
+    <project name="rdk/components/generic/rdk-oe/meta-rdk-ext" path="meta-rdk-ext"/>
+    <project name="rdk/components/generic/rdk-oe/meta-rdk-video" path="meta-rdk-video"/>
+    <project name="rdk/components/generic/rdk_logger"/>
+    <project name="rdk/components/generic/sys_mon_tools/rdklogctrl"/>
+    <project name="rdk/components/generic/syslog_helper"/>
+    <project name="rdk/components/generic/telemetry"/>
+    <project name="rdk/components/opensource/oe/meta-raspberrypi" path="meta-raspberrypi"/>
     <project name="rdk/components/opensource/oe/meta-rtlwifi" path="meta-rtlwifi" revision="rdk/morty"/>
-    <project name="rdk/components/opensource/sysint" revision="rdk-next"/>
-    <project name="rdk/devices/opensource/intel-x86-pc/emulator/sysint" path="rdk/components/opensource/sysint/device" revision="rdk-next"/>
-    <project name="rdk/devices/opensource/raspberrypi/sysint" path="rdk/components/opensource/sysint/devicerpi" revision="rdk-next"/>
-    <project name="rdk/devices/raspberrypi/devicesettings" revision="rdk-next"/>
-    <project name="rdkc/components/opensource/camera-apps" revision="rdk-next"/>
-    <project name="rdkc/components/opensource/camera-hal" revision="rdk-next"/>
-    <project name="rdkc/components/opensource/camera/ledmgr" revision="rdk-next"/>
-    <project name="rdkc/components/opensource/configMgr" revision="rdk-next"/>
-    <project name="rdkc/components/opensource/cvr" revision="rdk-next"/>
-    <project name="rdkc/components/opensource/httpClients" revision="rdk-next"/>
-    <project name="rdkc/components/opensource/ledmgr" revision="rdk-next"/>
-    <project name="rdkc/components/opensource/plugins" revision="rdk-next"/>
-    <project name="rdkc/components/opensource/pwstream" revision="rdk-next"/>
-    <project name="rdkc/components/opensource/rms" revision="rdk-next"/>
-    <project name="rdkc/components/opensource/sensorhal" revision="rdk-next"/>
-    <project name="rdkc/components/opensource/streamerhal" revision="rdk-next"/>
-    <project name="rdkc/components/opensource/thumbnail" revision="rdk-next"/>
-    <project name="rdkc/devices/raspberrypi/mediastreamer" revision="rdk-next"/>
-    <project name="rdkc/devices/raspberrypi/tdkc" path="rdkc/tools/tdkc/platform/raspberrypi" revision="rdk-next"/>
-    <project name="rdkc/tools/tdkc" revision="rdk-next"/>
+    <project name="rdk/components/opensource/sysint"/>
+    <project name="rdk/devices/opensource/intel-x86-pc/emulator/sysint" path="rdk/components/opensource/sysint/device"/>
+    <project name="rdk/devices/opensource/raspberrypi/sysint" path="rdk/components/opensource/sysint/devicerpi"/>
+    <project name="rdk/devices/raspberrypi/devicesettings"/>
+    <project name="rdkc/components/opensource/camera-apps"/>
+    <project name="rdkc/components/opensource/camera-hal"/>
+    <project name="rdkc/components/opensource/camera/ledmgr"/>
+    <project name="rdkc/components/opensource/configMgr"/>
+    <project name="rdkc/components/opensource/cvr"/>
+    <project name="rdkc/components/opensource/httpClients"/>
+    <project name="rdkc/components/opensource/ledmgr"/>
+    <project name="rdkc/components/opensource/plugins"/>
+    <project name="rdkc/components/opensource/pwstream"/>
+    <project name="rdkc/components/opensource/rms"/>
+    <project name="rdkc/components/opensource/sensorhal"/>
+    <project name="rdkc/components/opensource/streamerhal"/>
+    <project name="rdkc/components/opensource/thumbnail"/>
+    <project name="rdkc/devices/raspberrypi/mediastreamer"/>
+    <project name="rdkc/devices/raspberrypi/tdkc" path="rdkc/tools/tdkc/platform/raspberrypi"/>
+    <project name="rdkc/tools/tdkc"/>
 </manifest>
