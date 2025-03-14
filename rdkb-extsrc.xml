@@ -10,6 +10,7 @@
     <project name="components/opensource/OMI"/>
     <project name="components/opensource/gdbus-client"/>
     <project name="plume-design/meta-rdk-opensync" remote="github" path="meta-rdk-opensync" revision="osync_4.4.0"/>
+    <project name="meta-arm" remote="yocto" path="meta-arm" revision="kirkstone"/>
     <project name="rdk/components/generic/OvsAgent"/>
     <project name="rdk/components/generic/WebconfigFramework"/>
     <project name="rdk/components/generic/breakpad_wrapper"/>
@@ -38,7 +39,6 @@
     <project name="rdk/components/generic/syslog_helper"/>
     <project name="rdk/components/generic/telemetry"/>
     <project name="rdk/components/generic/xupnp"/>
-    <project name="rdk/components/opensource/oe/meta-raspberrypi" path="meta-raspberrypi"/>
     <project name="rdk/components/opensource/oe/meta-rtlwifi" path="meta-rtlwifi" revision="rdk/morty"/>
     <project name="rdk/devices/raspberrypi/webpa-client"/>
     <project name="rdkb/components/generic/CcspLogAgent"/>
