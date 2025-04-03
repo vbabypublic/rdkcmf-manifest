@@ -23,7 +23,6 @@
     <project name="rdk/components/generic/rdk_logger" revision="rdk-next"/>
     <project name="rdk/components/generic/sys_mon_tools/rdklogctrl" revision="rdk-next"/>
     <project name="rdk/components/generic/syslog_helper" revision="rdk-next"/>
-    <project name="rdk/components/generic/telemetry" revision="rdk-next"/>
     <project name="rdk/components/opensource/oe/meta-raspberrypi" path="meta-raspberrypi" revision="rdk/morty"/>
     <project name="rdk/components/opensource/oe/meta-rtlwifi" path="meta-rtlwifi" revision="rdk/morty"/>
     <project name="rdk/components/opensource/sysint" revision="rdk-next"/>

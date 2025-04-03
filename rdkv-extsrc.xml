@@ -101,7 +101,6 @@
     <project name="rdk/components/generic/sys_mon_tools/sys_utils" revision="rdk-next"/>
     <project name="rdk/components/generic/sys_mon_tools/udhcpc-opt43" revision="rdk-next"/>
     <project name="rdk/components/generic/syslog_helper" revision="rdk-next"/>
-    <project name="rdk/components/generic/telemetry" revision="rdk-next"/>
     <project name="rdk/components/generic/tr69hostif" revision="rdk-next"/>
     <project name="rdk/components/generic/trm" revision="rdk-next"/>
     <project name="rdk/components/generic/ttsengine" revision="rdk-next"/>
