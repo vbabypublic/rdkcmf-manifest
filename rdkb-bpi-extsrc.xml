@@ -33,7 +33,6 @@
     <project name="rdk/components/generic/sys_mon_tools/mem_analyser_tools" revision="rdk-next"/>
     <project name="rdk/components/generic/sys_mon_tools/sys_resource" revision="rdk-next"/>
     <project name="rdk/components/generic/syslog_helper" revision="rdk-next"/>
-    <project name="rdk/components/generic/telemetry" revision="rdk-next"/>
     <project name="rdk/components/generic/xupnp" revision="rdk-next"/>
     <project name="rdk/devices/raspberrypi/webpa-client" revision="rdk-next"/>
     <project name="rdkcentral/rdkb-halif-platform" remote="github" path="rdkb/components/opensource/ccsp/rdkb-halif-platform" revision="main"/>
