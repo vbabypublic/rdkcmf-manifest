@@ -72,7 +72,6 @@
     <project name="rdkb/components/opensource/ccsp/GwProvApp-ePON" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/LanManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/MeshAgent" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/OneWifi" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/PlatformManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/PowerManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/RdkCellularManager" revision="rdk-next"/>
@@ -85,7 +84,6 @@
     <project name="rdkb/components/opensource/ccsp/Utopia" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/Xconf" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/hal" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/hal/rdk-wifi-hal" path="rdkb/components/opensource/ccsp/rdk-wifi-hal" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/halinterface" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/hotspot" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/sysint" revision="rdk-next"/>
