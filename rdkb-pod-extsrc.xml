@@ -5,31 +5,31 @@
     <remote name="github" fetch="https://github.com" review=""/>
     <remote name="yocto" fetch="http://git.yoctoproject.org/git" review=""/>
     <remote name="openembedded" fetch="https://git.openembedded.org" review=""/>
-    <default remote="cmf" revision="master" sync-j="2"/>
+    <default remote="cmf" revision="nightly/20250425-kirkstone" sync-j="2"/>
     <include name="oe-layers.xml"/>
     <project name="plume-design/meta-rdk-opensync" remote="github" path="meta-rdk-opensync" revision="osync_4.4.0"/>
-    <project name="rdk/components/generic/rdk-oe/meta-cmf" path="meta-cmf" revision="rdk-next"/>
-    <project name="rdk/components/generic/rdk-oe/meta-cmf-broadband" path="meta-cmf-broadband" revision="rdk-next"/>
-    <project name="rdk/components/generic/rdk-oe/meta-cmf-mesh" path="meta-cmf-mesh" revision="rdk-next"/>
-    <project name="rdk/components/generic/rdk-oe/meta-cmf-raspberrypi" path="meta-cmf-raspberrypi" revision="rdk-next"/>
-    <project name="rdk/components/generic/rdk-oe/meta-rdk" path="meta-rdk" revision="rdk-next"/>
-    <project name="rdk/components/generic/rdk-oe/meta-rdk-broadband" path="meta-rdk-broadband" revision="rdk-next"/>
-    <project name="rdk/components/generic/rdk-oe/meta-rdk-ext" path="meta-rdk-ext" revision="rdk-next"/>
-    <project name="rdk/components/generic/rdk_logger" revision="rdk-next"/>
-    <project name="rdk/components/generic/sys_mon_tools/mem_analyser_tools" revision="rdk-next"/>
-    <project name="rdk/components/generic/sys_mon_tools/sys_resource" revision="rdk-next"/>
-    <project name="rdk/components/generic/syslog_helper" revision="rdk-next"/>
-    <project name="rdk/components/generic/xupnp" revision="rdk-next"/>
-    <project name="rdk/components/opensource/oe/meta-raspberrypi" path="meta-raspberrypi" revision="kirkstone"/>
+    <project name="rdk/components/generic/rdk-oe/meta-cmf" path="meta-cmf"/>
+    <project name="rdk/components/generic/rdk-oe/meta-cmf-broadband" path="meta-cmf-broadband"/>
+    <project name="rdk/components/generic/rdk-oe/meta-cmf-mesh" path="meta-cmf-mesh"/>
+    <project name="rdk/components/generic/rdk-oe/meta-cmf-raspberrypi" path="meta-cmf-raspberrypi"/>
+    <project name="rdk/components/generic/rdk-oe/meta-rdk" path="meta-rdk"/>
+    <project name="rdk/components/generic/rdk-oe/meta-rdk-broadband" path="meta-rdk-broadband"/>
+    <project name="rdk/components/generic/rdk-oe/meta-rdk-ext" path="meta-rdk-ext"/>
+    <project name="rdk/components/generic/rdk_logger"/>
+    <project name="rdk/components/generic/sys_mon_tools/mem_analyser_tools"/>
+    <project name="rdk/components/generic/sys_mon_tools/sys_resource"/>
+    <project name="rdk/components/generic/syslog_helper"/>
+    <project name="rdk/components/generic/xupnp"/>
+    <project name="rdk/components/opensource/oe/meta-raspberrypi" path="meta-raspberrypi"/>
     <project name="rdk/components/opensource/oe/meta-rtlwifi" path="meta-rtlwifi" revision="rdk/morty"/>
-    <project name="rdkb/components/opensource/ccsp/halinterface" revision="rdk-next"/>
-    <project name="rdkb/devices/raspberrypi/hal" path="rdkb/components/opensource/ccsp/hal/source/bridgeutil/devices_rpi" revision="rdk-next"/>
-    <project name="rdkb/devices/raspberrypi/hal" path="rdkb/components/opensource/ccsp/hal/source/dhcpv4c/devices_rpi" revision="rdk-next"/>
-    <project name="rdkb/devices/raspberrypi/hal" path="rdkb/components/opensource/ccsp/hal/source/ethsw/devices_rpi" revision="rdk-next"/>
-    <project name="rdkb/devices/raspberrypi/hal" path="rdkb/components/opensource/ccsp/hal/source/platform/devices_rpi" revision="rdk-next"/>
-    <project name="rdkb/devices/raspberrypi/hal" path="rdkb/components/opensource/ccsp/hal/source/wifi/devices_rpi" revision="rdk-next"/>
-    <project name="rdkb/devices/raspberrypi/hal" revision="rdk-next"/>
-    <project name="rdkcentral/hal-voice-asterisk" remote="github" path="components/opensource/hal-voice-asterisk" revision="main"/>
+    <project name="rdkb/components/opensource/ccsp/halinterface"/>
+    <project name="rdkb/devices/raspberrypi/hal" path="rdkb/components/opensource/ccsp/hal/source/bridgeutil/devices_rpi"/>
+    <project name="rdkb/devices/raspberrypi/hal" path="rdkb/components/opensource/ccsp/hal/source/dhcpv4c/devices_rpi"/>
+    <project name="rdkb/devices/raspberrypi/hal" path="rdkb/components/opensource/ccsp/hal/source/ethsw/devices_rpi"/>
+    <project name="rdkb/devices/raspberrypi/hal" path="rdkb/components/opensource/ccsp/hal/source/platform/devices_rpi"/>
+    <project name="rdkb/devices/raspberrypi/hal" path="rdkb/components/opensource/ccsp/hal/source/wifi/devices_rpi"/>
+    <project name="rdkb/devices/raspberrypi/hal"/>
+    <project name="rdkcentral/hal-voice-asterisk" remote="github" path="components/opensource/hal-voice-asterisk"/>
     <project name="rdkcentral/hal-wifi-cfg80211" remote="github" path="components/opensource/hal-wifi-cfg80211"/>
-    <project name="rdkcentral/meta-rdk-wan" remote="github" path="meta-rdk-wan" revision="main"/>
+    <project name="rdkcentral/meta-rdk-wan" remote="github" path="meta-rdk-wan"/>
 </manifest>
