@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dad9bdc0_ab869d6b",
+        "filename": "oe-layers.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1003114
+      },
+      "writtenOn": "2025-05-20T02:55:57Z",
+      "side": 1,
+      "message": "As discussed,please add meta-lts-mixins rust support",
+      "revId": "988e782b2ca5edd2c9e705b088a9c0b9eeb64d3c",
+      "serverId": "f53e107a-f6b2-4b25-8f39-b455c25fa705"
+    }
+  ]
+}
