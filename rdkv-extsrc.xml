@@ -31,7 +31,6 @@
     <project name="rdk/components/generic/bluetooth" revision="rdk-next"/>
     <project name="rdk/components/generic/bluetooth_leAppMgr" revision="rdk-next"/>
     <project name="rdk/components/generic/bluetooth_mgr" revision="rdk-next"/>
-    <project name="rdk/components/generic/breakpad_wrapper" revision="rdk-next"/>
     <project name="rdk/components/generic/control" revision="rdk-next"/>
     <project name="rdk/components/generic/cpuprocanalyzer" revision="rdk-next"/>
     <project name="rdk/components/generic/crashlog" revision="rdk-next"/>
