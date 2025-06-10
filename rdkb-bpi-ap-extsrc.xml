@@ -28,16 +28,12 @@
     <project name="rdkb/components/opensource/ccsp/GwProvApp" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/hal" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/halinterface" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/sysint" revision="rdk-next"/>
-    <project name="rdkb/devices/intel-x86-pc/emulator/sysint" path="rdkb/components/opensource/ccsp/sysint/device" revision="rdk-next"/>
     <project name="rdkb/devices/raspberrypi/hal" path="rdkb/components/opensource/ccsp/hal/source/bridgeutil/devices_rpi" revision="rdk-next"/>
     <project name="rdkb/devices/raspberrypi/hal" path="rdkb/components/opensource/ccsp/hal/source/dhcpv4c/devices_rpi" revision="rdk-next"/>
     <project name="rdkb/devices/raspberrypi/hal" path="rdkb/components/opensource/ccsp/hal/source/ethsw/devices_rpi" revision="rdk-next"/>
     <project name="rdkb/devices/raspberrypi/hal" path="rdkb/components/opensource/ccsp/hal/source/platform/devices_rpi" revision="rdk-next"/>
     <project name="rdkb/devices/raspberrypi/hal" path="rdkb/components/opensource/ccsp/hal/source/wifi/devices_rpi" revision="rdk-next"/>
     <project name="rdkb/devices/raspberrypi/hal" revision="rdk-next"/>
-    <project name="rdkb/devices/raspberrypi/sysint" path="rdkb/components/opensource/ccsp/sysint/devicerpi" revision="rdk-next"/>
-    <project name="rdkcentral/bananapi-sysint" remote="github" path="rdkb/components/opensource/ccsp/sysint/devicebpi" revision="develop"/>
     <project name="rdkcentral/meta-cmf-bananapi" remote="github" path="meta-cmf-bananapi" revision="develop"/>
     <project name="rdkcentral/meta-rdk-wan" remote="github" path="meta-rdk-wan" revision="main"/>
 </manifest>
