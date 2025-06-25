@@ -5,7 +5,7 @@
     <remote name="github" fetch="https://github.com" review=""/>
     <remote name="yocto" fetch="http://git.yoctoproject.org/git" review=""/>
     <remote name="openembedded" fetch="https://git.openembedded.org" review=""/>
-    <default remote="cmf" revision="nightly/20250624-dunfell" sync-j="2"/>
+    <default remote="cmf" revision="rdkv-2025q2-dunfell-final" sync-j="2"/>
     <include name="oe-layers.xml"/>
     <project name="components/generic/rdk-oe/meta-cmf-video" path="meta-cmf-video"/>
     <project name="meta-rust/meta-rust" remote="github" path="meta-rust" revision="083f6103b914c2f162b3f966822d9aeaf8cb6b99" upstream="master"/>
