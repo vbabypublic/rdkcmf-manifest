@@ -81,7 +81,6 @@
     <project name="rdk/components/generic/rdkmediaplayer" revision="rdk-next"/>
     <project name="rdk/components/generic/rdkssa" revision="rdk-next"/>
     <project name="rdk/components/generic/rdkversion" revision="rdk-next"/>
-    <project name="rdk/components/generic/rdm" revision="rdk-next"/>
     <project name="rdk/components/generic/rfc" revision="rdk-next"/>
     <project name="rdk/components/generic/rmf_tools/generate_si_cache" revision="rdk-next"/>
     <project name="rdk/components/generic/rmf_tools/tenableHDCP" revision="rdk-next"/>
