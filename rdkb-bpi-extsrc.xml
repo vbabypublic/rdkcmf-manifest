@@ -41,7 +41,6 @@
     <project name="rdkb/components/generic/notify_comp" revision="rdk-next"/>
     <project name="rdkb/components/generic/sso" revision="rdk-next"/>
     <project name="rdkb/components/generic/startParodus" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/CcspAdvSecurity" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspCMAgent" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspCommonLibrary" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspCr" revision="rdk-next"/>
