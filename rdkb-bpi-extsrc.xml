@@ -40,15 +40,10 @@
     <project name="rdk/components/generic/xupnp" revision="rdk-next"/>
     <project name="rdk/devices/raspberrypi/webpa-client" revision="rdk-next"/>
     <project name="rdkb/components/generic/harvester" revision="rdk-next"/>
-    <project name="rdkb/components/generic/json-rpc" revision="rdk-next"/>
-    <project name="rdkb/components/generic/mtu_modifier" revision="rdk-next"/>
-    <project name="rdkb/components/generic/notify_comp" revision="rdk-next"/>
     <project name="rdkb/components/generic/sso" revision="rdk-next"/>
-    <project name="rdkb/components/generic/startParodus" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspCMAgent" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspCommonLibrary" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspCr" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/CcspDmCli" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspEPONAgent" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspEthAgent" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspHomeSecurity" revision="rdk-next"/>
@@ -57,16 +52,11 @@
     <project name="rdkb/components/opensource/ccsp/CcspMoCA" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspMtaAgent" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspPandM" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/CcspPsm" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/CcspSnmpPa" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspTr069Pa" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspWifiAgent" revision="main"/>
-    <project name="rdkb/components/opensource/ccsp/CcspXDNS" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/CoreNetLib" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/DhcpManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/FirmwareSanity" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/GwProvApp" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/GwProvApp-EthWan" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/GwProvApp-ePON" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/LanManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/MeshAgent" revision="rdk-next"/>
