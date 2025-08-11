@@ -21,7 +21,6 @@
     <project name="rdk/components/generic/rdk-oe/meta-rdk-ext" path="meta-rdk-ext" revision="rdk-next"/>
     <project name="rdk/components/generic/rdk_logger" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspCommonLibrary" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/CcspCr" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/GwProvApp" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/hal" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/halinterface" revision="rdk-next"/>
