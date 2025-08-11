@@ -41,14 +41,8 @@
     <project name="rdk/devices/raspberrypi/webpa-client" revision="rdk-next"/>
     <project name="rdkb/components/generic/harvester" revision="rdk-next"/>
     <project name="rdkb/components/generic/sso" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/CcspCMAgent" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspCommonLibrary" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/CcspCr" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspEPONAgent" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/CcspEthAgent" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/CcspHomeSecurity" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/CcspLMLite" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/CcspMisc" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspMoCA" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspMtaAgent" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspPandM" revision="rdk-next"/>
@@ -58,24 +52,16 @@
     <project name="rdkb/components/opensource/ccsp/FirmwareSanity" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/GwProvApp" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/GwProvApp-ePON" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/LanManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/MeshAgent" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/PlatformManager" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/PowerManager" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/RdkCellularManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/RdkCellularManager-MM" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/RdkInterDeviceManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/RdkLedManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/RdkPlatformManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/RdkTelcoVoiceManager" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/TestAndDiagnostic" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/Utopia" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/Xconf" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/hal" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/halinterface" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/hotspot" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/webui" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/webui-bwg" revision="rdk-next"/>
     <project name="rdkb/devices/intel-x86-pc/emulator/tdkb" path="rdkb/tools/tdkb/platform/rdkbemulator" revision="rdk-next"/>
     <project name="rdkb/devices/raspberrypi/hal" path="rdkb/components/opensource/ccsp/hal/source/bridgeutil/devices_rpi" revision="rdk-next"/>
     <project name="rdkb/devices/raspberrypi/hal" path="rdkb/components/opensource/ccsp/hal/source/dhcpv4c/devices_rpi" revision="rdk-next"/>
