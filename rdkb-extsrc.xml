@@ -38,24 +38,16 @@
     <project name="rdk/components/opensource/oe/meta-rtlwifi" path="meta-rtlwifi" revision="rdk/morty"/>
     <project name="rdk/devices/raspberrypi/webpa-client" revision="rdk-next"/>
     <project name="rdkb/components/generic/CcspLogAgent" revision="rdk-next"/>
-    <project name="rdkb/components/generic/harvester" revision="rdk-next"/>
     <project name="rdkb/components/generic/sso" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/CcspCommonLibrary" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspEPONAgent" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/CcspMoCA" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/CcspMtaAgent" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspPandM" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/CcspTr069Pa" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspWifiAgent" revision="main"/>
     <project name="rdkb/components/opensource/ccsp/FirmwareSanity" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/GwProvApp" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/GwProvApp-ePON" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/PlatformManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/RdkCellularManager-MM" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/RdkInterDeviceManager" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/RdkPlatformManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/RdkTelcoVoiceManager" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/Utopia" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/hal" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/halinterface" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/sysint" revision="rdk-next"/>
