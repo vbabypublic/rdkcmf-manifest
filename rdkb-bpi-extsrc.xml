@@ -43,7 +43,6 @@
     <project name="rdkb/components/opensource/ccsp/GwProvApp-ePON" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/PlatformManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/RdkCellularManager-MM" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/RdkInterDeviceManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/RdkTelcoVoiceManager" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/hal" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/halinterface" revision="rdk-next"/>
