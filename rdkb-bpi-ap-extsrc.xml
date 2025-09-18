@@ -19,7 +19,6 @@
     <project name="rdk/components/generic/rdk-oe/meta-rdk" path="meta-rdk" revision="rdk-next"/>
     <project name="rdk/components/generic/rdk-oe/meta-rdk-broadband" path="meta-rdk-broadband" revision="rdk-next"/>
     <project name="rdk/components/generic/rdk-oe/meta-rdk-ext" path="meta-rdk-ext" revision="rdk-next"/>
-    <project name="rdk/components/generic/rdk_logger" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/hal" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/halinterface" revision="rdk-next"/>
     <project name="rdkb/devices/raspberrypi/hal" path="rdkb/components/opensource/ccsp/hal/source/bridgeutil/devices_rpi" revision="rdk-next"/>

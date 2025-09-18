@@ -27,7 +27,6 @@
     <project name="rdk/components/generic/rdk-oe/meta-rdk" path="meta-rdk" revision="rdk-next"/>
     <project name="rdk/components/generic/rdk-oe/meta-rdk-broadband" path="meta-rdk-broadband" revision="rdk-next"/>
     <project name="rdk/components/generic/rdk-oe/meta-rdk-ext" path="meta-rdk-ext" revision="rdk-next"/>
-    <project name="rdk/components/generic/rdk_logger" revision="rdk-next"/>
     <project name="rdk/components/generic/rdkssa" revision="rdk-next"/>
     <project name="rdk/components/generic/rfc" revision="rdk-next"/>
     <project name="rdk/components/generic/sys_mon_tools/mem_analyser_tools" revision="rdk-next"/>
