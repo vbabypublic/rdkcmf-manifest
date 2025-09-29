@@ -10,13 +10,11 @@
     <project name="components/opensource/OMI"/>
     <project name="components/opensource/gdbus-client"/>
     <project name="plume-design/meta-rdk-opensync" remote="github" path="meta-rdk-opensync" revision="osync_4.4.0"/>
-    <project name="rdk/components/generic/OvsAgent" revision="rdk-next"/>
     <project name="rdk/components/generic/WebconfigFramework" revision="rdk-next"/>
     <project name="rdk/components/generic/cpuprocanalyzer" revision="rdk-next"/>
     <project name="rdk/components/generic/crashupload" revision="rdk-next"/>
     <project name="rdk/components/generic/dca" revision="rdk-next"/>
     <project name="rdk/components/generic/dcm" revision="rdk-next"/>
-    <project name="rdk/components/generic/jst" revision="rdk-next"/>
     <project name="rdk/components/generic/libSyscallWrapper" revision="rdk-next"/>
     <project name="rdk/components/generic/libunpriv" revision="rdk-next"/>
     <project name="rdk/components/generic/lxc-container-generator"/>
@@ -30,7 +28,6 @@
     <project name="rdk/components/generic/sys_mon_tools/mem_analyser_tools" revision="rdk-next"/>
     <project name="rdk/components/generic/sys_mon_tools/sys_resource" revision="rdk-next"/>
     <project name="rdk/components/generic/syslog_helper" revision="rdk-next"/>
-    <project name="rdk/components/generic/xupnp" revision="rdk-next"/>
     <project name="rdk/components/opensource/oe/meta-raspberrypi" path="meta-raspberrypi" revision="dunfell"/>
     <project name="rdk/components/opensource/oe/meta-rtlwifi" path="meta-rtlwifi" revision="rdk/morty"/>
     <project name="rdk/devices/raspberrypi/webpa-client" revision="rdk-next"/>

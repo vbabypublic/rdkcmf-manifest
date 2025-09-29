@@ -54,7 +54,6 @@
     <project name="rdk/components/generic/iarmmgrs" path="rdk/components/generic/iarmmgrsheaders" revision="rdk-next"/>
     <project name="rdk/components/generic/iarmmgrs" revision="rdk-next"/>
     <project name="rdk/components/generic/injectedbundle" revision="rdk-next"/>
-    <project name="rdk/components/generic/jst" revision="rdk-next"/>
     <project name="rdk/components/generic/ledmgr" revision="rdk-next"/>
     <project name="rdk/components/generic/libSyscallWrapper" revision="rdk-next"/>
     <project name="rdk/components/generic/libunpriv" revision="rdk-next"/>
@@ -109,7 +108,6 @@
     <project name="rdk/components/generic/wifi" revision="rdk-next"/>
     <project name="rdk/components/generic/xr-voice-sdk" revision="rdk-next"/>
     <project name="rdk/components/generic/xraudio-hal_ctrlm" revision="rdk-next"/>
-    <project name="rdk/components/generic/xupnp" revision="rdk-next"/>
     <project name="rdk/components/opensource/gstreamer-direct-platform" revision="rdk-next"/>
     <project name="rdk/components/opensource/oe/meta-raspberrypi" path="meta-raspberrypi" revision="dunfell"/>
     <project name="rdk/components/opensource/oe/meta-rtlwifi" path="meta-rtlwifi" revision="rdk/morty"/>
