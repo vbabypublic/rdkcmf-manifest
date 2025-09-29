@@ -10,13 +10,11 @@
     <include name="oe-layers.xml"/>
     <project name="components/opensource/gdbus-client"/>
     <project name="plume-design/meta-rdk-opensync" remote="github" path="meta-rdk-opensync" revision="osync_4.4.0"/>
-    <project name="rdk/components/generic/OvsAgent" revision="rdk-next"/>
     <project name="rdk/components/generic/WebconfigFramework" revision="rdk-next"/>
     <project name="rdk/components/generic/cpuprocanalyzer" revision="rdk-next"/>
     <project name="rdk/components/generic/crashupload" revision="rdk-next"/>
     <project name="rdk/components/generic/dca" revision="rdk-next"/>
     <project name="rdk/components/generic/dcm" revision="rdk-next"/>
-    <project name="rdk/components/generic/jst" revision="rdk-next"/>
     <project name="rdk/components/generic/libSyscallWrapper" revision="rdk-next"/>
     <project name="rdk/components/generic/libunpriv" revision="rdk-next"/>
     <project name="rdk/components/generic/lxc-container-generator"/>
@@ -32,25 +30,14 @@
     <project name="rdk/components/generic/sys_mon_tools/mem_analyser_tools" revision="rdk-next"/>
     <project name="rdk/components/generic/sys_mon_tools/sys_resource" revision="rdk-next"/>
     <project name="rdk/components/generic/syslog_helper" revision="rdk-next"/>
-    <project name="rdk/components/generic/xupnp" revision="rdk-next"/>
     <project name="rdk/devices/raspberrypi/webpa-client" revision="rdk-next"/>
     <project name="rdkb/components/generic/sso" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspEPONAgent" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/CcspPandM" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/CcspWifiAgent" revision="main"/>
     <project name="rdkb/components/opensource/ccsp/FirmwareSanity" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/GwProvApp-ePON" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/PlatformManager" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/RdkCellularManager-MM" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/hal" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/halinterface" revision="rdk-next"/>
     <project name="rdkb/devices/intel-x86-pc/emulator/tdkb" path="rdkb/tools/tdkb/platform/rdkbemulator" revision="rdk-next"/>
-    <project name="rdkb/devices/raspberrypi/hal" path="rdkb/components/opensource/ccsp/hal/source/bridgeutil/devices_rpi" revision="rdk-next"/>
-    <project name="rdkb/devices/raspberrypi/hal" path="rdkb/components/opensource/ccsp/hal/source/dhcpv4c/devices_rpi" revision="rdk-next"/>
-    <project name="rdkb/devices/raspberrypi/hal" path="rdkb/components/opensource/ccsp/hal/source/ethsw/devices_rpi" revision="rdk-next"/>
-    <project name="rdkb/devices/raspberrypi/hal" path="rdkb/components/opensource/ccsp/hal/source/platform/devices_rpi" revision="rdk-next"/>
-    <project name="rdkb/devices/raspberrypi/hal" path="rdkb/components/opensource/ccsp/hal/source/wifi/devices_rpi" revision="rdk-next"/>
-    <project name="rdkb/devices/raspberrypi/hal" revision="rdk-next"/>
     <project name="rdkb/devices/raspberrypi/tdkb" path="rdkb/tools/tdkb/platform/raspberrypi" revision="rdk-next"/>
     <project name="rdkb/devices/rdkbemu/rdkbemu_xb3" path="rdkb/components/opensource/ccsp/xb3" revision="rdk-next"/>
     <project name="rdkb/tools/tdkb" revision="rdk-next"/>
