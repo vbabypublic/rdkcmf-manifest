@@ -38,7 +38,6 @@
     <project name="rdk/components/generic/control" revision="rdk-next"/>
     <project name="rdk/components/generic/cpuprocanalyzer" revision="rdk-next"/>
     <project name="rdk/components/generic/crashlog" revision="rdk-next"/>
-    <project name="rdk/components/generic/crashupload" revision="rdk-next"/>
     <project name="rdk/components/generic/dca" revision="rdk-next"/>
     <project name="rdk/components/generic/dcm" revision="rdk-next"/>
     <project name="rdk/components/generic/devicesettings" revision="rdk-next"/>
