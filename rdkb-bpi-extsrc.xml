@@ -110,5 +110,6 @@
     <project name="rdkcentral/meta-rdk-wan" remote="github" path="meta-rdk-wan" revision="feature-rdkb-scarthgap"/>
     <project name="rdkcentral/rdkb-halif-platform" remote="github" path="rdkb/components/opensource/ccsp/rdkb-halif-platform"/>
     <project name="rdkcentral/meta-rdk-oss-reference" remote="github" path="meta-rdk-oss-reference" revision="feature/RDKBACC-484-rdkb-scarthgap" />
+    <project name="rdkcentral/meta-oss-common-config" remote="github" path="meta-oss-common-config" revision="feature/RDKBACC-484-rdkb-scarthgap" />
     <project name="rdkcentral/meta-rdk-auxiliary" remote="github" path="meta-rdk-auxiliary" revision="feature/RDKBACC-484-rdkb-scarthgap" />
 </manifest>
