@@ -5,7 +5,7 @@
     <remote name="github" fetch="https://github.com" review=""/>
     <remote name="yocto" fetch="http://git.yoctoproject.org/git" review=""/>
     <remote name="openembedded" fetch="https://git.openembedded.org" review=""/>
-    <default remote="cmf" revision="rdkb-2025q2-kirkstone" sync-j="2"/>
+    <default remote="cmf" revision="rdkb-test-release-kirkstone" sync-j="2"/>
     <include name="oe-layers.xml"/>
     <project name="components/opensource/OMI"/>
     <project name="components/opensource/gdbus-client"/>
@@ -38,7 +38,7 @@
     <project name="rdk/components/generic/syslog_helper"/>
     <project name="rdk/components/generic/xupnp"/>
     <project name="rdk/components/opensource/oe/meta-raspberrypi" path="meta-raspberrypi"/>
-    <project name="rdk/components/opensource/oe/meta-rtlwifi" path="meta-rtlwifi" revision="rdk/morty"/>
+    <project name="rdk/components/opensource/oe/meta-rtlwifi" path="meta-rtlwifi"/>
     <project name="rdk/devices/raspberrypi/webpa-client"/>
     <project name="rdkb/components/generic/CcspLogAgent"/>
     <project name="rdkb/components/generic/harvester"/>
