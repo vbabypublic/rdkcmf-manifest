@@ -54,7 +54,6 @@
     <project name="rdk/components/generic/iarmmgrs" revision="rdk-next"/>
     <project name="rdk/components/generic/injectedbundle" revision="rdk-next"/>
     <project name="rdk/components/generic/ledmgr" revision="rdk-next"/>
-    <project name="rdk/components/generic/libSyscallWrapper" revision="rdk-next"/>
     <project name="rdk/components/generic/libusbctrl" revision="rdk-next"/>
     <project name="rdk/components/generic/lxc-container-generator"/>
     <project name="rdk/components/generic/lxccpid"/>
