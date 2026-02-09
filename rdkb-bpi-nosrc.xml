@@ -10,7 +10,7 @@
     <include name="oe-layers.xml"/>
     <project name="filogic/rdk-b/meta-cmf-filogic" remote="mediatek" path="meta-cmf-filogic" revision="211fa3d81ae19cc5c6be731d52b1aa6733336b71"/>
     <project name="filogic/rdk-b/meta-filogic" remote="mediatek" path="meta-filogic" revision="c67a32a7c8876b328a8d1eeaca213e860d85b3ce"/>
-    <project name="meta-lts-mixins" remote="yocto" revision="dcc60f3115a8133c4013ce36cb6fe0969c07d6f5" upstream="kirkstone/rust"/>
+    <project name="meta-lts-mixins" remote="yocto" revision="75c503be95d147a846bf02461fd975e74c1abe6f" upstream="kirkstone/rust"/>
     <project name="plume-design/meta-rdk-opensync" remote="github" path="meta-rdk-opensync" revision="osync_4.4.0"/>
     <project name="rdk/components/generic/rdk-oe/meta-cmf" path="meta-cmf" revision="rdk-next"/>
     <project name="rdk/components/generic/rdk-oe/meta-cmf-broadband" path="meta-cmf-broadband" revision="rdk-next"/>
