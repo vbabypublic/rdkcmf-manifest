@@ -36,7 +36,6 @@
     <project name="rdkb/components/opensource/ccsp/FirmwareSanity" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/GwProvApp-ePON" revision="rdk-next"/>
     <project name="rdkb/components/opensource/ccsp/PlatformManager" revision="rdk-next"/>
-    <project name="rdkb/components/opensource/ccsp/sysint" revision="rdk-next"/>
     <project name="rdkb/devices/ci20/hal"/>
     <project name="rdkb/devices/emulator/hal" revision="rdk-next"/>
     <project name="rdkb/devices/intel-x86-pc/emulator/sysint" path="rdkb/components/opensource/ccsp/sysint/device" revision="rdk-next"/>
