@@ -6,7 +6,7 @@
     <remote name="yocto" fetch="http://git.yoctoproject.org/git" review=""/>
     <remote name="openembedded" fetch="https://git.openembedded.org" review=""/>
     <remote name="mediatek" fetch="https://git01.mediatek.com" review=""/>
-    <default remote="cmf" revision="rdkb-2026q1-kirkstone" sync-j="2"/>
+    <default remote="cmf" revision="rdk8-1.0.0" sync-j="2"/>
     <include name="oe-layers.xml"/>
     <project name="filogic/rdk-b/meta-cmf-filogic" remote="mediatek" path="meta-cmf-filogic" revision="211fa3d81ae19cc5c6be731d52b1aa6733336b71"/>
     <project name="filogic/rdk-b/meta-filogic" remote="mediatek" path="meta-filogic" revision="c67a32a7c8876b328a8d1eeaca213e860d85b3ce"/>
